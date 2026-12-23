@@ -1,0 +1,1075 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Кейсы Leadspikers — 23 проекта с цифрами, перепиской и разбором</title>
+<meta name="description" content="Подробные кейсы Leadspikers: встречи с ЛПР под ключ, обучение команд и реактивация базы. Воронка в цифрах, пример переписки, возражения и цена встречи.">
+<link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+<link rel="preload" href="../assets/fonts/unbounded-cyrillic-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/site.css?v=6">
+<link rel="stylesheet" href="../assets/hdr.css?v=3">
+<link rel="stylesheet" href="../assets/home.css?v=9">
+<style>:root{--kx-acc:#FF4D00;--kx-ink:#171717;--kx-ink2:#5c5b57;--kx-ink3:#8d8b85;--kx-bg:#F7F5F0;--kx-card:#fff;--kx-line:#E8E5DE;--kx-lav:#E3DCFF;--kx-lav-s:#F1EDFF;--kx-mint:#CFF3DE;--kx-mint-s:#EAF9F0;--kx-yel:#FFE27A;--kx-yel-s:#FFF4C7;--kx-pk:#FFD9CC;--kx-pk-s:#FFF0EA;--kx-grn:#0F7A4B}
+.kx-hero,.kx-find,.kx-math,.kx-formats{font-family:Onest,system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--kx-ink)}
+.kx-hero{padding:56px 0 24px}
+.kx-eyebrow{margin:0 0 14px;font-weight:600;color:var(--kx-acc);font-size:15px}
+.kx-hero h1{font-family:Unbounded,Onest,sans-serif;font-weight:800;font-size:clamp(30px,4.6vw,54px);line-height:1.06;letter-spacing:-.02em;margin:0 0 18px;max-width:17ch}
+.kx-lead{font-size:19px;line-height:1.5;color:var(--kx-ink2);max-width:62ch;margin:0 0 32px}
+.kx-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.kx-stats>div{background:var(--kx-card);border:1px solid var(--kx-line);border-radius:20px;padding:20px}
+.kx-stats>div:nth-child(1){background:var(--kx-mint-s)}.kx-stats>div:nth-child(2){background:var(--kx-yel-s)}.kx-stats>div:nth-child(3){background:var(--kx-lav-s)}.kx-stats>div:nth-child(4){background:var(--kx-pk-s)}
+.kx-stats b{display:block;font-family:Unbounded,Onest,sans-serif;font-weight:800;font-size:clamp(22px,2.4vw,30px);letter-spacing:-.02em;margin-bottom:8px}
+.kx-stats span{font-size:14px;line-height:1.4;color:var(--kx-ink2)}
+.kx-find{padding:40px 0 24px}
+.kx-find h2,.kx-math h2,.kx-formats h2{font-family:Unbounded,Onest,sans-serif;font-weight:800;font-size:clamp(24px,3vw,36px);letter-spacing:-.02em;margin:0}
+.kx-fhead{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;margin-bottom:20px}
+.kx-search input{width:min(420px,90vw);font:inherit;font-size:15px;padding:13px 16px;border-radius:14px;border:1px solid var(--kx-line);background:#fff}
+.kx-search input:focus{outline:2px solid var(--kx-acc);outline-offset:1px}
+.kx-frow{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:10px}
+.kx-frow>span{font-size:13px;color:var(--kx-ink3);width:100px;flex:none}
+.kx-f-btn{font:inherit;font-size:14px;padding:9px 14px;border-radius:999px;border:1px solid var(--kx-line);background:#fff;color:var(--kx-ink);cursor:pointer;transition:.15s}
+.kx-f-btn i{font-style:normal;color:var(--kx-ink3);margin-left:2px}
+.kx-f-btn:hover{border-color:var(--kx-ink)}
+.kx-f-btn.on{background:var(--kx-ink);color:#fff;border-color:var(--kx-ink)}.kx-f-btn.on i{color:#bbb}
+.kx-count{font-size:14px;color:var(--kx-ink3);margin:16px 0 12px}
+.kx-list{display:flex;flex-direction:column;gap:12px}
+.kx-case{background:var(--kx-card);border:1px solid var(--kx-line);border-radius:24px;overflow:hidden;scroll-margin-top:90px}
+.kx-case[hidden]{display:none}
+.kx-head{all:unset;box-sizing:border-box;width:100%;cursor:pointer;display:grid;grid-template-columns:minmax(190px,1.1fr) 2.4fr auto auto;grid-template-areas:"id h big more" "tags h big more";gap:6px 24px;align-items:center;padding:20px 24px}
+.kx-head:focus-visible{outline:2px solid var(--kx-acc);outline-offset:-2px;border-radius:24px}
+.kx-head:hover .kx-more{background:var(--kx-ink);color:#fff}
+.kx-id{grid-area:id;display:flex;gap:12px;align-items:center}
+.kx-id b{display:block;font-size:17px}.kx-id small{display:block;font-size:13px;color:var(--kx-ink3);margin-top:2px}
+.kx-logo,.kx-mono{width:40px;height:40px;border-radius:12px;flex:none;object-fit:contain;background:#fff;border:1px solid var(--kx-line)}
+.kx-mono{display:grid;place-items:center;font-family:Unbounded,Onest,sans-serif;font-weight:800;font-size:15px;background:var(--kx-lav);border:0}
+.kx-tags{grid-area:tags;display:flex;flex-wrap:wrap;gap:6px}
+.kx-chip{display:inline-block;font-size:12px;font-weight:600;padding:4px 10px;border-radius:999px;background:var(--kx-bg);color:var(--kx-ink2);white-space:nowrap}
+.kx-chip.t1{background:var(--kx-yel)}.kx-chip.t2{background:var(--kx-lav)}.kx-chip.t3{background:var(--kx-mint)}.kx-chip.t4{background:var(--kx-pk)}.kx-chip.n{background:var(--kx-ink);color:#fff}
+.kx-h{grid-area:h;font-size:18px;line-height:1.35;font-weight:600}
+.kx-big{grid-area:big;text-align:right;min-width:110px}
+.kx-big b{display:block;font-family:Unbounded,Onest,sans-serif;font-weight:800;font-size:26px;letter-spacing:-.02em;color:var(--kx-acc)}
+.kx-big small{font-size:12px;color:var(--kx-ink3)}
+.kx-more{grid-area:more;font-size:14px;font-weight:600;padding:10px 14px;border-radius:12px;background:var(--kx-bg);transition:.15s;white-space:nowrap}
+.kx-more .c,.kx-case.open .kx-more .o{display:none}.kx-case.open .kx-more .c{display:inline}
+.kx-body{display:none;padding:4px 24px 28px;border-top:1px solid var(--kx-line)}
+.kx-case.open .kx-body{display:block}
+.kx-body h5{margin:0 0 10px;font-size:13px;font-weight:700;color:var(--kx-acc);text-transform:none;letter-spacing:0}
+.kx-body p{margin:0;font-size:15.5px;line-height:1.55;color:var(--kx-ink)}
+.kx-funnel{display:flex;align-items:stretch;gap:10px;margin:22px 0 16px}
+.kx-funnel>i{align-self:center;font-style:normal;color:var(--kx-ink3);font-size:20px}
+.kx-f{flex:1;border-radius:18px;padding:18px 20px;background:var(--kx-bg)}
+.kx-f1{background:var(--kx-yel-s)}.kx-f2{background:var(--kx-mint-s)}
+.kx-f b{display:block;font-family:Unbounded,Onest,sans-serif;font-weight:800;font-size:clamp(22px,2.6vw,32px);letter-spacing:-.02em}
+.kx-f span{font-size:14px;color:var(--kx-ink2)}
+.kx-2{display:grid;grid-template-columns:1.4fr 1fr;gap:12px;margin-bottom:12px}
+.kx-insight{background:var(--kx-ink);color:#fff;border-radius:18px;padding:22px}
+.kx-insight h5{color:var(--kx-yel)!important}.kx-insight p{color:#fff!important;font-size:17px!important;line-height:1.5}
+.kx-fit{background:var(--kx-lav-s);border-radius:18px;padding:22px}
+.kx-kpis{display:flex;gap:18px;margin-top:16px;flex-wrap:wrap}
+.kx-kpis b{display:block;font-size:20px;font-weight:700}.kx-kpis span{font-size:13px;color:var(--kx-ink2)}
+.kx-ctx{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:12px}
+.kx-ctx>div{border:1px solid var(--kx-line);border-radius:18px;padding:20px}
+.kx-steps{background:var(--kx-bg);border-radius:18px;padding:22px;margin-bottom:12px}
+.kx-steps ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:10px;counter-reset:s}
+.kx-steps li{background:#fff;border-radius:14px;padding:16px 16px 16px 50px;position:relative;counter-increment:s}
+.kx-steps li:before{content:counter(s,decimal-leading-zero);position:absolute;left:16px;top:16px;font-family:Unbounded,Onest,sans-serif;font-weight:800;font-size:13px;color:var(--kx-acc)}
+.kx-steps li b{display:block;font-size:15px;margin-bottom:6px}.kx-steps li span{font-size:14px;line-height:1.5;color:var(--kx-ink2)}
+.kx-msg{margin-bottom:12px}
+.kx-chatwrap{display:grid;grid-template-columns:minmax(300px,440px) 1fr;gap:16px;align-items:start}
+.kx-phone{margin:0;border-radius:26px;overflow:hidden;background:#cfdccf;border:6px solid var(--kx-ink);box-shadow:0 10px 30px rgba(0,0,0,.08)}
+.kx-ph-top{display:flex;gap:10px;align-items:center;padding:10px 14px;background:#fff;border-bottom:1px solid #e4e4e4}
+.kx-ph-top b{display:block;font-size:14px}.kx-ph-top small{font-size:12px;color:#8a8f94}
+.kx-ava{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:#7c9cf0;color:#fff;font-weight:700;font-size:14px}
+.kx-ph-body{padding:14px 10px 6px;display:flex;flex-direction:column;gap:6px;background:#d7e4d2 radial-gradient(circle at 20% 20%,rgba(255,255,255,.35) 0 2px,transparent 3px) 0 0/22px 22px}
+.kx-b{max-width:86%;padding:8px 11px 18px;border-radius:14px;font-size:14px;line-height:1.45;position:relative;box-shadow:0 1px 1px rgba(0,0,0,.08)}
+.kx-b p{margin:0 0 6px!important;font-size:14px!important;line-height:1.45!important}.kx-b p:last-child{margin:0!important}
+.kx-b i{position:absolute;right:9px;bottom:3px;font-style:normal;font-size:11px;color:#6f9a6a}
+.kx-b.me{align-self:flex-end;background:#e6ffd6;border-bottom-right-radius:4px}
+.kx-b.them{align-self:flex-start;background:#fff;border-bottom-left-radius:4px}.kx-b.them i{color:#a0a4a8}
+.kx-b.sys{align-self:center;background:rgba(0,0,0,.28);color:#fff;font-size:12px;padding:4px 10px;border-radius:999px;box-shadow:none}
+.kx-phone figcaption{background:#fff;font-size:12px;color:var(--kx-ink3);padding:8px 14px}
+.kx-seg{border-radius:4px;padding:0 2px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.kx-seg sup{font-size:9px;font-weight:800;margin-left:2px;color:var(--kx-ink)}
+.kx-seg.kx-hook{background:#FFE9A3}.kx-seg.kx-pers{background:#E3DCFF}.kx-seg.kx-value{background:#C9F0D9}.kx-seg.kx-ask{background:#FFD3C2}
+.kx-why{border:1px solid var(--kx-line);border-radius:18px;padding:22px}
+.kx-why ol{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:12px}
+.kx-why li{display:flex;gap:12px;align-items:flex-start}
+.kx-why li>b{flex:none;width:28px;height:28px;border-radius:8px;display:grid;place-items:center;font-size:13px}
+.kx-why li.kx-hook>b{background:#FFE9A3}.kx-why li.kx-pers>b{background:#E3DCFF}.kx-why li.kx-value>b{background:#C9F0D9}.kx-why li.kx-ask>b{background:#FFD3C2}
+.kx-why strong{display:block;font-size:15px}.kx-why span{font-size:14px;color:var(--kx-ink2);line-height:1.45}
+.kx-objs{margin-bottom:12px}
+.kx-objg{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:10px}
+.kx-obj{border:1px solid var(--kx-line);border-radius:16px;padding:16px}
+.kx-obj b{display:block;font-size:15px;margin-bottom:6px}.kx-obj span{font-size:14px;color:var(--kx-ink2);line-height:1.5}
+.kx-res{background:var(--kx-mint-s);border-radius:18px;padding:22px;margin-bottom:12px}
+.kx-cta{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;background:var(--kx-yel-s);border-radius:18px;padding:18px 22px}
+.kx-cta p{font-weight:600}
+.kx-btn{display:inline-flex;gap:8px;align-items:center;background:var(--kx-ink);color:#fff!important;text-decoration:none;font-weight:600;font-size:15px;padding:13px 20px;border-radius:14px;transition:.15s}
+.kx-btn:hover{background:var(--kx-acc)}
+.kx-empty{padding:24px;background:#fff;border-radius:20px;border:1px dashed var(--kx-line);margin:0}
+.kx-math{padding:40px 0}
+.kx-mh{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;align-items:end;margin-bottom:18px}
+.kx-mh p{max-width:52ch;color:var(--kx-ink2);margin:0;line-height:1.5}
+.kx-avg{display:flex;gap:10px;align-items:stretch;margin-bottom:16px}
+.kx-avg>i{align-self:center;font-style:normal;font-size:22px;color:var(--kx-ink3)}
+.kx-avg>div{flex:1;background:#fff;border:1px solid var(--kx-line);border-radius:20px;padding:22px}
+.kx-avg b{display:block;font-family:Unbounded,Onest,sans-serif;font-weight:800;font-size:clamp(26px,3vw,38px);letter-spacing:-.02em;margin-bottom:6px}
+.kx-avg span{font-size:14px;color:var(--kx-ink2)}
+.kx-calc{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.kx-calc-in,.kx-calc-out{border-radius:22px;padding:26px}
+.kx-calc-in{background:#fff;border:1px solid var(--kx-line);display:grid;grid-template-columns:1fr 1fr;gap:14px;align-content:start}
+.kx-calc-in h3{grid-column:1/-1;margin:0;font-size:20px}
+.kx-calc-in label{font-size:13px;color:var(--kx-ink2);display:flex;flex-direction:column;gap:6px}
+.kx-calc-in input{font:inherit;font-size:17px;font-weight:600;padding:12px 14px;border:1px solid var(--kx-line);border-radius:12px;background:var(--kx-bg)}
+.kx-calc-in .kx-fine{grid-column:1/-1}
+.kx-fine{font-size:13px;color:var(--kx-ink3);margin:0;line-height:1.45}
+.kx-calc-out{background:var(--kx-ink);color:#fff;display:grid;grid-template-columns:1fr 1fr;gap:18px;align-content:start}
+.kx-calc-out span{display:block;font-size:13px;color:#bdbbb5;margin-bottom:4px}
+.kx-calc-out b{font-family:Unbounded,Onest,sans-serif;font-weight:800;font-size:clamp(20px,2.2vw,28px);letter-spacing:-.02em}
+.kx-roi{grid-column:1/-1;background:#2a2a2a;border-radius:16px;padding:16px}.kx-roi b{color:var(--kx-yel);font-size:clamp(26px,3vw,40px)}
+.kx-calc-out .kx-btn{grid-column:1/-1;justify-self:start;background:var(--kx-acc)}.kx-calc-out .kx-btn:hover{background:#fff;color:var(--kx-ink)!important}
+.kx-formats{padding:40px 0 24px}
+.kx-fmt{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:18px 0 28px}
+.kx-fmt>div{background:#fff;border:1px solid var(--kx-line);border-radius:22px;padding:24px;display:flex;flex-direction:column;gap:12px}
+.kx-fmt>div>.kx-chip{align-self:flex-start}
+.kx-fmt h3{margin:0;font-size:19px;line-height:1.3}.kx-fmt p{margin:0;color:var(--kx-ink2);line-height:1.5;font-size:15px}
+.kx-fmt b{font-size:16px}.kx-fmt a{color:var(--kx-acc);font-weight:600;text-decoration:none;margin-top:auto}
+.kx-ndas h3{margin:0 0 6px;font-size:20px}
+.kx-ndag{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:14px}
+.kx-nda{background:#fff;border:1px solid var(--kx-line);border-radius:18px;padding:18px;display:flex;flex-direction:column;gap:6px}
+.kx-nda small{color:var(--kx-ink3);font-size:12px}.kx-nda b{font-size:15px;line-height:1.3}.kx-nda p{margin:0;font-size:13.5px;color:var(--kx-ink2);line-height:1.45}
+.kx-picked{margin-top:14px;font-size:15px;background:var(--kx-yel-s);padding:10px 14px;border-radius:12px;display:inline-block}
+@media (max-width:980px){
+ .kx-stats{grid-template-columns:1fr 1fr}
+ .kx-head{grid-template-columns:1fr auto;grid-template-areas:"id big" "tags tags" "h h" "more more"}
+ .kx-more{text-align:center}
+ .kx-2,.kx-ctx,.kx-chatwrap,.kx-calc,.kx-fmt{grid-template-columns:1fr}
+ .kx-steps ol,.kx-objg{grid-template-columns:1fr 1fr}
+ .kx-ndag{grid-template-columns:1fr 1fr}
+}
+@media (max-width:640px){
+ .kx-hero{padding-top:32px}.kx-lead{font-size:17px}
+ .kx-head{padding:16px;gap:10px}.kx-body{padding:4px 16px 20px}
+ .kx-funnel,.kx-avg{flex-direction:column}.kx-funnel>i,.kx-avg>i{transform:rotate(90deg);align-self:center}
+ .kx-steps ol,.kx-objg,.kx-ndag,.kx-calc-in,.kx-calc-out{grid-template-columns:1fr}
+ .kx-frow>span{width:100%}
+ .kx-big b{font-size:22px}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">К содержанию</a>
+<header class="hdr"><div class="wrap">
+  <a class="logo" href="/" aria-label="Leadspikers — на главную"><svg class="lmark" viewBox="0 0 32 32" aria-hidden="true"><g transform="rotate(-8 16 16)"><rect x="2.5" y="2.5" width="12.5" height="12.5" rx="4" fill="#6A5BE2"/><rect x="17" y="2.5" width="12.5" height="12.5" rx="4" fill="#E9A76C"/><rect x="2.5" y="17" width="12.5" height="12.5" rx="4" fill="#B4CEA8"/><rect x="17" y="17" width="12.5" height="12.5" rx="4" fill="#7F97E3"/></g></svg>leadspikers</a>
+  <nav class="nav" aria-label="Основное меню">
+    <div class="dd"><button type="button" aria-expanded="false" aria-haspopup="true">Продукты <svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+      <div class="menu" role="menu">
+        <a href="/" role="menuitem"><em class="mi1">01</em><b>Встречи под ключ</b><span>Находим ЛПР и назначаем встречи через Telegram и Email</span></a>
+        <a href="/reactivation/" role="menuitem"><em class="mi2">02</em><b>Реактивация базы</b><span>Возвращаем на встречу клиентов из вашей CRM, которые не купили</span></a>
+        <a href="/training/" role="menuitem"><em class="mi3">03</em><b>Обучение команды</b><span>Учим команду автоматическому аутричу за 6 занятий</span></a>
+      </div>
+    </div>
+    <a href="/cases/" aria-current="page">Кейсы</a>
+    <a href="/#prices">Цены</a>
+    <a href="/#team">О нас</a>
+    <a href="#contact">Контакты</a>
+  </nav>
+  <div class="cta"><a class="btn sm" href="/#lead">Получить встречи</a></div>
+  <button class="burger" type="button" aria-label="Меню" aria-expanded="false"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 5h14M2 9h14M2 13h14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></button>
+</div></header>
+<nav class="mnav" aria-label="Мобильное меню">
+  <a href="/">Встречи под ключ<small>Telegram и Email</small></a>
+  <a href="/reactivation/">Реактивация базы<small>Клиенты из вашей CRM</small></a>
+  <a href="/training/">Обучение команды<small>6 занятий, до 5 человек</small></a>
+  <a href="/cases/">Кейсы</a>
+  <a href="/#prices">Цены</a>
+  <a href="/#team">О нас</a>
+  <a class="btn" href="/#lead">Оставить заявку</a>
+</nav>
+<main id="main">
+<section class="kx-hero"><div class="wrap">
+  <p class="kx-eyebrow">Кейсы Leadspikers</p>
+  <h1>23 проекта: кому писали, что писали и&nbsp;сколько встреч получилось</h1>
+  <p class="kx-lead">Каждый кейс разобран полностью: воронка в&nbsp;цифрах, главная находка, этапы работы, пример переписки и&nbsp;как мы отвечали на&nbsp;возражения. Выберите свою задачу и&nbsp;аудиторию — покажем похожие проекты.</p>
+  <div class="kx-stats">
+    <div><b>до&nbsp;50%</b><span>встреч заканчиваются сделкой: IThub 50%, JOBSKI 41%, dmp.one 29,6%</span></div>
+    <div><b>5&nbsp;000–15&nbsp;000&nbsp;₽</b><span>цена встречи с&nbsp;ЛПР в&nbsp;проектах под ключ</span></div>
+    <div><b>от&nbsp;2&nbsp;500&nbsp;₽</b><span>за&nbsp;встречу, когда аутрич ведёт ваша команда после обучения</span></div>
+    <div><b>3–7%</b><span>старой базы возвращаются на&nbsp;встречу или запись после реактивации</span></div>
+  </div>
+</div></section>
+
+<section class="kx-find" id="find"><div class="wrap">
+  <div class="kx-fhead"><h2>Найдите свой кейс</h2><label class="kx-search"><input type="search" placeholder="Ниша или компания: клиника, SaaS, франшиза…" aria-label="Поиск по кейсам"></label></div>
+  <div class="kx-frow"><span>Задача</span><button type="button" class="kx-f-btn on" data-task="all">Все задачи</button><button type="button" class="kx-f-btn" data-task="turnkey">Встречи под ключ <i>10</i></button><button type="button" class="kx-f-btn" data-task="team">Своя команда аутрича <i>6</i></button><button type="button" class="kx-f-btn" data-task="rx">Реактивация базы <i>6</i></button><button type="button" class="kx-f-btn" data-task="partners">Партнёрства <i>1</i></button></div>
+  <div class="kx-frow"><span>Кому пишем</span><button type="button" class="kx-f-btn on" data-aud="all">Все</button><button type="button" class="kx-f-btn" data-aud="owner">Собственники <i>13</i></button><button type="button" class="kx-f-btn" data-aud="cmo">Маркетинг <i>1</i></button><button type="button" class="kx-f-btn" data-aud="csuite">Коммерческие и финдиректора <i>2</i></button><button type="button" class="kx-f-btn" data-aud="hrd">HRD <i>3</i></button><button type="button" class="kx-f-btn" data-aud="tech">Инженеры <i>2</i></button><button type="button" class="kx-f-btn" data-aud="clients">Клиенты из вашей базы <i>4</i></button></div>
+  <p class="kx-count" role="status"></p>
+  <div class="kx-list"><article class="kx-case open" id="case-dmp" data-task="turnkey" data-aud="cmo" data-q="dmp.one dmp-платформа, adtech 27 встреч с директорами по маркетингу, каждая третья закончилась продажей cmo, руководители маркетинга, ecommerce и performance-направлений в компаниях с заметными рекламными бюджетами. dmp.one собирает данные об аудитории и помогает компаниям получать больше лидов с того же рекламного бюджета.">
+  <button class="kx-head" type="button" aria-expanded="true">
+    <span class="kx-id"><img class="kx-logo" src="/assets/img/logos/dmp.webp" alt="" width="40" height="40" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'kx-mono',textContent:'D'}))"><span><b>dmp.one</b><small>DMP-платформа, AdTech</small></span></span>
+    <span class="kx-tags"><span class="kx-chip t1">Встречи под ключ</span><span class="kx-chip s">Telegram</span></span>
+    <span class="kx-h">27 встреч с директорами по маркетингу, каждая третья закончилась продажей</span>
+    <span class="kx-big"><b>27</b><small>встреч с CMO</small></span>
+    <span class="kx-more"><em class="o">Смотреть разбор</em><em class="c">Свернуть</em></span>
+  </button>
+  <div class="kx-body">
+    <div class="kx-funnel"><div class="kx-f kx-f0"><b>≈ 900</b><span>сообщений ЛПР</span></div><i aria-hidden="true">→</i><div class="kx-f kx-f1"><b>27</b><span>встреч с CMO</span></div><i aria-hidden="true">→</i><div class="kx-f kx-f2"><b>8</b><span>продаж</span></div></div>
+    <div class="kx-2">
+      <div class="kx-insight"><h5>Главная находка</h5><p>Директору по маркетингу неинтересна «платформа». Ему интересна его собственная цифра лидов. Ответы пошли, когда первое сообщение начало говорить про его рекламу, а не про наш продукт.</p></div>
+      <div class="kx-fit"><h5>Этот кейс про вас, если</h5><p>Вы продаёте сложный B2B-продукт руководителю, до которого не дозвониться: CMO, коммерческому или финансовому директору.</p><div class="kx-kpis"><div><b>29,6%</b><span>встреча → продажа</span></div><div><b>≈ 3%</b><span>сообщение → встреча</span></div></div></div>
+    </div>
+    <div class="kx-ctx">
+      <div><h5>Клиент</h5><p>dmp.one собирает данные об аудитории и помогает компаниям получать больше лидов с того же рекламного бюджета.</p></div>
+      <div><h5>Какая была проблема</h5><p>Продукт сложный и недешёвый, решение принимает руководитель маркетинга. Холодные звонки и рассылки «про DMP» до таких людей не доходят: на слово «платформа» CMO не отвечает.</p></div>
+      <div><h5>Кому писали</h5><p>CMO, руководители маркетинга, eCommerce и performance-направлений в компаниях с заметными рекламными бюджетами.</p></div>
+    </div>
+    <div class="kx-steps"><h5>Как добились</h5><ol><li><b>Отобрали компании с живой рекламой</b><span>Смотрели, кто сейчас крутит платную рекламу, ищет performance-маркетологов и достаточно велик, чтобы считать стоимость лида.</span></li><li><b>Нашли конкретного человека</b><span>В каждой компании искали того, кто отвечает за лиды и бюджет, и его личный Telegram.</span></li><li><b>Проверили 2–3 захода на малом сегменте</b><span>Оставили тот, на который отвечали по делу, а не «нам не надо».</span></li><li><b>Писали про его рекламу</b><span>Каждое первое сообщение привязано к каналам и задачам конкретной компании.</span></li><li><b>Вели диалог руками</b><span>Уточняли, кто отвечает за лиды, отвечали на вопросы и согласовывали тему встречи.</span></li><li><b>Масштабировали рабочий заход</b><span>То, что сработало на тесте, раскатили на весь сегмент.</span></li></ol></div>
+    <div class="kx-msg"><h5>Что писали</h5><div class="kx-chatwrap">
+  <figure class="kx-phone" aria-label="Пример переписки">
+    <div class="kx-ph-top"><span class="kx-ava">Л</span><div><b>ЛПР</b><small>был(а) недавно</small></div></div>
+    <div class="kx-ph-body"><div class="kx-b me"><span class="kx-seg kx-pers" data-n="1">Анна, добрый день! Видела, что вы запустили рекламу нового направления в Директе и VK.<sup>1</sup></span> <span class="kx-seg kx-value" data-n="2">Когда каналов несколько, часть бюджета обычно уходит на тех, кто уже был на сайте и так бы купил. Мы в dmp.one помогаем это отсекать и докупать новую аудиторию на те же деньги.<sup>2</sup></span> <span class="kx-seg kx-ask" data-n="3">Покажу на вашем примере за 20 минут?<sup>3</sup></span><i>12:04 ✓✓</i></div><div class="kx-b them">А как вы это посчитаете, у вас же нет наших данных?<i>12:31</i></div><div class="kx-b me">Для первого разговора не нужны: покажу на похожем проекте в вашей нише, а дальше посмотрим вашу аналитику, если будет интересно. Удобно во вторник или в четверг?<i>12:33 ✓✓</i></div><div class="kx-b them">Давайте в четверг в 15:00, подключу performance-менеджера<i>12:40</i></div><div class="kx-b sys">Встреча назначена · передали менеджеру с выжимкой</div></div>
+    <figcaption>Пример по сценарию проекта. Имена изменены.</figcaption>
+  </figure>
+  <div class="kx-why"><h5>Почему первое сообщение сработало</h5><ol><li class="kx-pers"><b>1</b><div><strong>Про него</strong><span>Деталь про компанию или человека, которую не вставишь в рассылку</span></div></li><li class="kx-value"><b>2</b><div><strong>Польза</strong><span>Его проблема в его словах, а не описание нашего продукта</span></div></li><li class="kx-ask"><b>3</b><div><strong>Маленький шаг</strong><span>Короткий созвон и выбор из двух дней вместо «давайте обсудим»</span></div></li></ol></div>
+</div></div>
+    <div class="kx-objs"><h5>Возражения и что отвечали</h5><div class="kx-objg"><div class="kx-obj"><b>«У вас нет наших данных»</b><span>Показываем похожий проект в нише, данные клиента нужны только на следующем шаге.</span></div><div class="kx-obj"><b>«У нас есть агентство»</b><span>Предлагаем встречу и агентству: речь про аудиторию, а не про замену подрядчика.</span></div></div></div>
+    
+    <div class="kx-cta"><p>Хотите так же в&nbsp;своей нише? Разберём вашу аудиторию и&nbsp;скажем, чего ждать.</p><a class="kx-btn" href="#lead" data-case="dmp.one">Хочу так же <span aria-hidden="true">→</span></a></div>
+  </div>
+</article><article class="kx-case" id="case-performia" data-task="rx" data-aud="clients hrd owner" data-q="performia обучение найму и управлению персоналом 4% тех, кому написали, дошли до zoom-встречи с консультантом 4 800 контактов из crm за несколько лет: выпускники прошлых программ, те, кто дошёл до консультации и отказался, и входящие заявки, которые так и не дошли до встречи. performia продаёт собственникам и hr-командам технологию найма и управления персоналом: многомесячный практикум, тренинги и тестирование кандидатов. продажа идёт через встречу с консультантом в zoom.">
+  <button class="kx-head" type="button" aria-expanded="false">
+    <span class="kx-id"><img class="kx-logo" src="/assets/img/logos/rx-performia.webp" alt="" width="40" height="40" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'kx-mono',textContent:'P'}))"><span><b>Performia</b><small>Обучение найму и управлению персоналом</small></span></span>
+    <span class="kx-tags"><span class="kx-chip t3">Реактивация базы</span><span class="kx-chip s">Telegram · B2B</span><span class="kx-chip s">Отказники</span><span class="kx-chip s">Входящие без встречи</span></span>
+    <span class="kx-h">4% тех, кому написали, дошли до Zoom-встречи с консультантом</span>
+    <span class="kx-big"><b>4%</b><small>кому написали → встреча</small></span>
+    <span class="kx-more"><em class="o">Смотреть разбор</em><em class="c">Свернуть</em></span>
+  </button>
+  <div class="kx-body">
+    <div class="kx-funnel"><div class="kx-f kx-f0"><b>4 800</b><span>контактов в базе</span></div><i aria-hidden="true">→</i><div class="kx-f kx-f1"><b>4%</b><span>кому написали → встреча</span></div><i aria-hidden="true">→</i><div class="kx-f kx-f2"><b>≈154</b><span>встречи с консультантом</span></div></div>
+    <div class="kx-2">
+      <div class="kx-insight"><h5>Главная находка</h5><p>Человек отвечает на свою историю, а не на акцию. В первом сообщении: год обучения и его собственные слова из отзыва. После этого предложение созвониться читается как продолжение разговора.</p></div>
+      <div class="kx-fit"><h5>Этот кейс про вас, если</h5><p>У вас продажа через консультацию, а в CRM годами копятся выпускники, отказники и заявки без встречи.</p></div>
+    </div>
+    <div class="kx-ctx">
+      <div><h5>Клиент</h5><p>Performia продаёт собственникам и HR-командам технологию найма и управления персоналом: многомесячный практикум, тренинги и тестирование кандидатов. Продажа идёт через встречу с консультантом в Zoom.</p></div>
+      <div><h5>Задача</h5><p>Вернуть людей, которые уже знают Перформию, на созвон с консультантом и продать им актуальную программу.</p></div>
+      <div><h5>Какая была база</h5><p>4 800 контактов из CRM за несколько лет: выпускники прошлых программ, те, кто дошёл до консультации и отказался, и входящие заявки, которые так и не дошли до встречи.</p></div>
+    </div>
+    <div class="kx-steps"><h5>Как добились</h5><ol><li><b>Разобрали историю каждого контакта</b><span>Подняли сделки, переписку и отзывы. Для каждого человека собрали: что проходил и в каком году, что написал в отзыве, на каком шаге остановился, кем работает сейчас.</span></li><li><b>Изучили прошлые продажи</b><span>Посмотрели, кто и после какого разговора покупал раньше. Так стало понятно, с каким поводом заходить к каждой группе: выпускникам интересно, что изменилось в технологии, отказникам нужен ответ на причину отказа.</span></li><li><b>Подобрали оффер автоматически</b><span>ИИ-агент сопоставлял историю человека с тем, что появилось в программах с тех пор, и выбирал, о чём писать: новые модули, ввод в должность, интервью на продуктивность или разбор текущей ситуации с командой.</span></li><li><b>Написали каждому лично</b><span>В первом сообщении: год обучения, его собственные слова из отзыва, что изменилось в технологии и одно простое предложение — созвон с консультантом. Никаких «у нас скидка на всё».</span></li><li><b>Вели диалог до встречи</b><span>Отвечали на вопросы, подстраивались под смену работы и график, предлагали слоты консультантов и подтверждали время.</span></li><li><b>Передали встречу консультанту</b><span>Консультант получал выжимку: что человек проходил, что писал в отзыве и на что откликнулся сейчас. На встрече продавали продукт.</span></li></ol></div>
+    <div class="kx-msg"><h5>Что писали</h5><div class="kx-chatwrap">
+  <figure class="kx-phone" aria-label="Пример переписки">
+    <div class="kx-ph-top"><span class="kx-ava">К</span><div><b>Клиент</b><small>был(а) недавно</small></div></div>
+    <div class="kx-ph-body"><div class="kx-b me"><p><span class="kx-seg kx-pers" data-n="1">Здравствуйте, Елена Викторовна!<sup>1</sup></span></p><p><span class="kx-seg kx-hook" data-n="2">Я из Перформии. В 2017 году вы проходили у нас «Полную технологию найма» и в отзыве написали, что обучение было полезным.<sup>2</sup></span></p><p><span class="kx-seg kx-value" data-n="3">За эти годы технология заметно выросла: добавились ввод в должность, управление и усиление сотрудников, а интервью стало интервью на продуктивность и вовлечённость.<sup>3</sup></span></p><p><span class="kx-seg kx-ask" data-n="4">Если вы по-прежнему отвечаете за найм в компании, организую созвон с консультантом: покажем, что нового, и посмотрим, что из этого полезно вам. Когда удобно?<sup>4</sup></span></p><i>12:04 ✓✓</i></div><div class="kx-b them">Здравствуйте, я уже не в той компании. На прошлой неделе получила у вас доступ для новой, в которой работаю сейчас. И, конечно, мне интересно всё, что касается улучшений технологии<i>12:31</i></div><div class="kx-b me">Добрый день! Отлично, тогда вам будет удобно созвониться в Zoom?<i>12:33 ✓✓</i></div><div class="kx-b them">Давайте на следующей неделе вечером, часов в 5–6<i>12:40</i></div><div class="kx-b me">У нас слоты с 11:00 до 15:00. Вам будет удобно в этом промежутке на следующей неделе? Если нет, уточню у коллег<i>12:41 ✓✓</i></div><div class="kx-b them">Четверг с 14:00 давайте пока зафиксируем<i>12:52</i></div><div class="kx-b sys">Встреча назначена · передали менеджеру с выжимкой</div></div>
+    <figcaption>Фрагмент реальной переписки. Имена и компании изменены.</figcaption>
+  </figure>
+  <div class="kx-why"><h5>Почему первое сообщение сработало</h5><ol><li class="kx-pers"><b>1</b><div><strong>Про него</strong><span>Деталь про компанию или человека, которую не вставишь в рассылку</span></div></li><li class="kx-hook"><b>2</b><div><strong>Повод</strong><span>Почему пишем именно сейчас: вакансия, запуск, прошлый запрос</span></div></li><li class="kx-value"><b>3</b><div><strong>Польза</strong><span>Его проблема в его словах, а не описание нашего продукта</span></div></li><li class="kx-ask"><b>4</b><div><strong>Маленький шаг</strong><span>Короткий созвон и выбор из двух дней вместо «давайте обсудим»</span></div></li></ol></div>
+</div></div>
+    <div class="kx-objs"><h5>Возражения и что отвечали</h5><div class="kx-objg"><div class="kx-obj"><b>«Я уже не работаю в той компании»</b><span>Не теряем контакт: уточняем, где человек сейчас, и переводим разговор на новую команду.</span></div><div class="kx-obj"><b>«Удобно только вечером»</b><span>Предлагаем ближайшие слоты консультантов и фиксируем время, не отпуская разговор.</span></div><div class="kx-obj"><b>«На этой неделе не получится»</b><span>Сразу переносим на следующую и просим выбрать день, чтобы встреча не потерялась.</span></div></div></div>
+    <div class="kx-res"><h5>Итог</h5><p>Из 4 800 контактов в Telegram удалось найти примерно 3 850, им и написали: у остальных не было актуального аккаунта. 4% из них дошли до встречи с консультантом в Zoom: около 154 встреч. Продажа происходила уже на встрече, у консультанта была полная история клиента.</p></div>
+    <div class="kx-cta"><p>Хотите так же в&nbsp;своей нише? Разберём вашу аудиторию и&nbsp;скажем, чего ждать.</p><a class="kx-btn" href="#lead" data-case="Performia">Хочу так же <span aria-hidden="true">→</span></a></div>
+  </div>
+</article><article class="kx-case" id="case-aimop" data-task="turnkey" data-aud="owner" data-q="аи моп ии-агенты для продаж 50 встреч с собственниками каждый месяц. клиент продлевает пакет ежемесячно собственники компаний с отделом продаж и заметным входящим потоком звонков и сообщений. ai-mop.ru делает голосовых и текстовых ии-агентов: агент берёт на себя первую линию звонков и переписки и передаёт менеджеру готового клиента.">
+  <button class="kx-head" type="button" aria-expanded="false">
+    <span class="kx-id"><img class="kx-logo" src="/assets/img/logos/aimop.webp" alt="" width="40" height="40" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'kx-mono',textContent:'А'}))"><span><b>АИ МОП</b><small>ИИ-агенты для продаж</small></span></span>
+    <span class="kx-tags"><span class="kx-chip t1">Встречи под ключ</span><span class="kx-chip s">Telegram</span></span>
+    <span class="kx-h">50 встреч с собственниками каждый месяц. Клиент продлевает пакет ежемесячно</span>
+    <span class="kx-big"><b>50</b><small>встреч в месяц</small></span>
+    <span class="kx-more"><em class="o">Смотреть разбор</em><em class="c">Свернуть</em></span>
+  </button>
+  <div class="kx-body">
+    <div class="kx-funnel"><div class="kx-f kx-f0"><b>≈ 1 700</b><span>сообщений в месяц</span></div><i aria-hidden="true">→</i><div class="kx-f kx-f1"><b>50</b><span>встреч в месяц</span></div><i aria-hidden="true">→</i><div class="kx-f kx-f2"><b>каждый месяц</b><span>продление пакета</span></div></div>
+    <div class="kx-2">
+      <div class="kx-insight"><h5>Главная находка</h5><p>Собственник не покупает «ИИ». Он покупает «перестать терять звонки». Поэтому мы пишем про его открытые вакансии операторов и пропущенные вечерние звонки, а встречу предлагаем как показ агента на его собственном сценарии.</p></div>
+      <div class="kx-fit"><h5>Этот кейс про вас, если</h5><p>Вам нужен ровный поток встреч каждый месяц без своего отдела аутрича: платите за встречи пакетом и продлеваете, когда видите результат.</p><div class="kx-kpis"><div><b>10 000 ₽</b><span>цена встречи</span></div><div><b>500 000 ₽</b><span>пакет в месяц</span></div></div></div>
+    </div>
+    <div class="kx-ctx">
+      <div><h5>Клиент</h5><p>ai-mop.ru делает голосовых и текстовых ИИ-агентов: агент берёт на себя первую линию звонков и переписки и передаёт менеджеру готового клиента.</p></div>
+      <div><h5>Какая была проблема</h5><p>Нужен стабильный поток встреч с собственниками, а свой отдел аутрича собирать и учить долго и дорого.</p></div>
+      <div><h5>Кому писали</h5><p>Собственники компаний с отделом продаж и заметным входящим потоком звонков и сообщений.</p></div>
+    </div>
+    <div class="kx-steps"><h5>Как добились</h5><ol><li><b>Ищем компании, которые теряют обращения</b><span>Признаки: открыты вакансии менеджеров и операторов, в отзывах жалуются на скорость ответа.</span></li><li><b>Выходим на собственника</b><span>Находим владельца и его Telegram, а не общий номер.</span></li><li><b>Пишем про его потери</b><span>Пропущенные звонки и долгий ответ, которые стоят компании заявок.</span></li><li><b>Предлагаем показ, а не презентацию</b><span>Агент на сценарии самой компании: собственник слышит, как тот отвечает его клиентам.</span></li><li><b>Доводим до времени в календаре</b><span>Передаём встречу с карточкой компании.</span></li><li><b>Отчитываемся пакетом</b><span>В конце месяца клиент видит результат и продлевает.</span></li></ol></div>
+    <div class="kx-msg"><h5>Что писали</h5><div class="kx-chatwrap">
+  <figure class="kx-phone" aria-label="Пример переписки">
+    <div class="kx-ph-top"><span class="kx-ava">Л</span><div><b>ЛПР</b><small>был(а) недавно</small></div></div>
+    <div class="kx-ph-body"><div class="kx-b me"><span class="kx-seg kx-pers" data-n="1">Сергей, добрый день! У вас в Москве три салона, и сейчас открыты две вакансии оператора колл-центра.<sup>1</sup></span> <span class="kx-seg kx-value" data-n="2">Обычно в такой момент часть звонков вечером и в выходные остаётся без ответа. Наш ИИ-агент берёт первую линию круглосуточно и сразу записывает клиента.<sup>2</sup></span> <span class="kx-seg kx-ask" data-n="3">Могу показать, как он ответил бы по вашему сценарию записи, займёт 20 минут.<sup>3</sup></span><i>12:04 ✓✓</i></div><div class="kx-b them">Мы уже пробовали робота, клиенты бросали трубку.<i>12:31</i></div><div class="kx-b me">Понимаю. Поэтому и предлагаю показать на вашем сценарии: послушаете, как агент отвечает на ваши частые вопросы, и сами решите. Удобно в среду или в пятницу?<i>12:33 ✓✓</i></div><div class="kx-b them">В пятницу в 12.<i>12:40</i></div><div class="kx-b sys">Встреча назначена · передали менеджеру с выжимкой</div></div>
+    <figcaption>Пример по сценарию проекта. Имена изменены.</figcaption>
+  </figure>
+  <div class="kx-why"><h5>Почему первое сообщение сработало</h5><ol><li class="kx-pers"><b>1</b><div><strong>Про него</strong><span>Деталь про компанию или человека, которую не вставишь в рассылку</span></div></li><li class="kx-value"><b>2</b><div><strong>Польза</strong><span>Его проблема в его словах, а не описание нашего продукта</span></div></li><li class="kx-ask"><b>3</b><div><strong>Маленький шаг</strong><span>Короткий созвон и выбор из двух дней вместо «давайте обсудим»</span></div></li></ol></div>
+</div></div>
+    <div class="kx-objs"><h5>Возражения и что отвечали</h5><div class="kx-objg"><div class="kx-obj"><b>«Пробовали робота, не зашло»</b><span>Показываем на сценарии клиента, чтобы он сам услышал разницу.</span></div><div class="kx-obj"><b>«У нас и так справляются»</b><span>Спрашиваем про вечер и выходные: именно там теряется больше всего.</span></div></div></div>
+    
+    <div class="kx-cta"><p>Хотите так же в&nbsp;своей нише? Разберём вашу аудиторию и&nbsp;скажем, чего ждать.</p><a class="kx-btn" href="#lead" data-case="АИ МОП">Хочу так же <span aria-hidden="true">→</span></a></div>
+  </div>
+</article><article class="kx-case" id="case-sona" data-task="rx" data-aud="clients" data-q="сона стоматология, владивосток 7% базы пациентов записались на приём вся база пациентов клиники за несколько лет, 15 000 контактов: давно не приходили на гигиену, не завершили план лечения, консультировались по имплантации и не начали, родители детей на ортодонтии. сона — частная стоматология во владивостоке: имплантация (несколько систем, от эконом- до премиум-класса), лечение под микроскопом, ортодонтия для детей и взрослых, гигиена.">
+  <button class="kx-head" type="button" aria-expanded="false">
+    <span class="kx-id"><img class="kx-logo" src="/assets/img/logos/rx-sona.webp" alt="" width="40" height="40" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'kx-mono',textContent:'С'}))"><span><b>СОНА</b><small>Стоматология, Владивосток</small></span></span>
+    <span class="kx-tags"><span class="kx-chip t3">Реактивация базы</span><span class="kx-chip s">Telegram · B2C</span><span class="kx-chip s">Вся база</span><span class="kx-chip s">Отказники</span></span>
+    <span class="kx-h">7% базы пациентов записались на приём</span>
+    <span class="kx-big"><b>7%</b><small>записались на приём</small></span>
+    <span class="kx-more"><em class="o">Смотреть разбор</em><em class="c">Свернуть</em></span>
+  </button>
+  <div class="kx-body">
+    <div class="kx-funnel"><div class="kx-f kx-f0"><b>15 000</b><span>пациентов в базе</span></div><i aria-hidden="true">→</i><div class="kx-f kx-f1"><b>7%</b><span>записались на приём</span></div><i aria-hidden="true">→</i><div class="kx-f kx-f2"><b>≈1 050</b><span>записей</span></div></div>
+    <div class="kx-2">
+      <div class="kx-insight"><h5>Главная находка</h5><p>Поводом стал план лечения, который остался в карте пациента. Пациент возвращается к своему врачу, а не на «акцию для всех».</p></div>
+      <div class="kx-fit"><h5>Этот кейс про вас, если</h5><p>У вас клиника или сервис с базой пациентов, которые давно не приходили или не закончили лечение.</p></div>
+    </div>
+    <div class="kx-ctx">
+      <div><h5>Клиент</h5><p>СОНА — частная стоматология во Владивостоке: имплантация (несколько систем, от эконом- до премиум-класса), лечение под микроскопом, ортодонтия для детей и взрослых, гигиена.</p></div>
+      <div><h5>Задача</h5><p>Вернуть пациентов в кресло: записать на приём, контрольный осмотр или продолжение лечения.</p></div>
+      <div><h5>Какая была база</h5><p>Вся база пациентов клиники за несколько лет, 15 000 контактов: давно не приходили на гигиену, не завершили план лечения, консультировались по имплантации и не начали, родители детей на ортодонтии.</p></div>
+    </div>
+    <div class="kx-steps"><h5>Как добились</h5><ol><li><b>Разобрали историю пациентов</b><span>По каждому пациенту: когда был последний визит, какое лечение проходил, что осталось в плане и чем закончилась консультация.</span></li><li><b>Разделили базу на группы</b><span>Давно не были на гигиене; не завершили план лечения; консультировались по имплантации, но не начали; детская ортодонтия; разовые визиты.</span></li><li><b>Подобрали повод для каждой группы</b><span>Гигиена и осмотр — для тех, кто давно не был. Продолжение плана — для тех, кто остановился. Подбор импланта под бюджет — для тех, кого остановила цена. Повод опирался на историю пациента и акции клиники.</span></li><li><b>Писали от имени клиники</b><span>Сообщение от администратора: кто пишет, когда пациент был в клинике, что осталось в плане, и предложение записаться к своему врачу.</span></li><li><b>Отвечали на вопросы и записывали</b><span>Цена, страх, «у меня всё нормально», неудобное время: отвечали по существу, предлагали свободные окна и подтверждали запись.</span></li><li><b>Передали запись в клинику</b><span>Администратор получал готовую запись с пометкой: с чем пациент придёт и о чём уже договорились в переписке.</span></li></ol></div>
+    <div class="kx-msg"><h5>Что писали</h5><div class="kx-chatwrap">
+  <figure class="kx-phone" aria-label="Пример переписки">
+    <div class="kx-ph-top"><span class="kx-ava">К</span><div><b>Клиент</b><small>был(а) недавно</small></div></div>
+    <div class="kx-ph-body"><div class="kx-b me"><p><span class="kx-seg kx-pers" data-n="1">Марина, здравствуйте! Это стоматология «СОНА» на Второй Речке.<sup>1</sup></span></p><p><span class="kx-seg kx-hook" data-n="2">Вы были у нас на консультации по имплантации, и в вашей карте остался план лечения. С тех пор у нас появились импланты разных систем и ценовых уровней, врач может подобрать вариант под ваш бюджет.<sup>2</sup></span></p><p><span class="kx-seg kx-ask" data-n="3">Если вопрос ещё актуален, запишу вас на осмотр к вашему врачу: он посмотрит, что изменилось, и обновит план. Удобнее в будни или в субботу?<sup>3</sup></span></p><i>12:04 ✓✓</i></div><div class="kx-b them">Здравствуйте. Я тогда не начала, потому что было дорого<i>12:31</i></div><div class="kx-b me">Понимаю. Сейчас в клинике несколько систем имплантов, от эконома до премиума. Врач покажет варианты и посчитает стоимость под вас, это ни к чему не обязывает<i>12:33 ✓✓</i></div><div class="kx-b them">А в субботу можно?<i>12:40</i></div><div class="kx-b me">Да, в субботу принимаем с 9 до 18. Есть 11:30 и 14:00, какое время удобнее?<i>12:41 ✓✓</i></div><div class="kx-b them">Давайте 11:30<i>12:52</i></div><div class="kx-b sys">Встреча назначена · передали менеджеру с выжимкой</div></div>
+    <figcaption>Типичный диалог по проекту. Имена изменены.</figcaption>
+  </figure>
+  <div class="kx-why"><h5>Почему первое сообщение сработало</h5><ol><li class="kx-pers"><b>1</b><div><strong>Про него</strong><span>Деталь про компанию или человека, которую не вставишь в рассылку</span></div></li><li class="kx-hook"><b>2</b><div><strong>Повод</strong><span>Почему пишем именно сейчас: вакансия, запуск, прошлый запрос</span></div></li><li class="kx-ask"><b>3</b><div><strong>Маленький шаг</strong><span>Короткий созвон и выбор из двух дней вместо «давайте обсудим»</span></div></li></ol></div>
+</div></div>
+    <div class="kx-objs"><h5>Возражения и что отвечали</h5><div class="kx-objg"><div class="kx-obj"><b>«Дорого»</b><span>Предлагаем подбор импланта и плана под бюджет и действующие акции клиники.</span></div><div class="kx-obj"><b>«У меня всё нормально»</b><span>Предлагаем короткий контрольный осмотр: проблемы на ранней стадии лечить проще и дешевле.</span></div><div class="kx-obj"><b>«Нет времени»</b><span>Предлагаем субботу и ближайшие свободные окна, записываем сразу в переписке.</span></div></div></div>
+    <div class="kx-res"><h5>Итог</h5><p>7% базы записались на приём — около 1 050 записей из 15 000 контактов. Клиника получила пациентов без рекламы: все они уже знали клинику и своего врача.</p></div>
+    <div class="kx-cta"><p>Хотите так же в&nbsp;своей нише? Разберём вашу аудиторию и&nbsp;скажем, чего ждать.</p><a class="kx-btn" href="#lead" data-case="СОНА">Хочу так же <span aria-hidden="true">→</span></a></div>
+  </div>
+</article><article class="kx-case" id="case-jobski" data-task="team" data-aud="owner" data-q="jobski hr-tech 27 встреч и 11 новых клиентов за два месяца, потом передали аутрич команде руководители и собственники компаний, у которых сейчас открыты вакансии. jobski — hr-tech сервис, который помогает компаниям быстрее закрывать вакансии.">
+  <button class="kx-head" type="button" aria-expanded="false">
+    <span class="kx-id"><img class="kx-logo" src="/assets/img/logos/jobski.webp" alt="" width="40" height="40" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'kx-mono',textContent:'J'}))"><span><b>JOBSKI</b><small>HR-Tech</small></span></span>
+    <span class="kx-tags"><span class="kx-chip t2">Своя команда аутрича</span><span class="kx-chip s">Telegram</span></span>
+    <span class="kx-h">27 встреч и 11 новых клиентов за два месяца, потом передали аутрич команде</span>
+    <span class="kx-big"><b>27</b><small>встреч</small></span>
+    <span class="kx-more"><em class="o">Смотреть разбор</em><em class="c">Свернуть</em></span>
+  </button>
+  <div class="kx-body">
+    <div class="kx-funnel"><div class="kx-f kx-f0"><b>≈ 900</b><span>сообщений ЛПР</span></div><i aria-hidden="true">→</i><div class="kx-f kx-f1"><b>27</b><span>встреч</span></div><i aria-hidden="true">→</i><div class="kx-f kx-f2"><b>11</b><span>клиентов</span></div></div>
+    <div class="kx-2">
+      <div class="kx-insight"><h5>Главная находка</h5><p>Лучший повод написать — свежая вакансия. Руководитель, у которого прямо сейчас висит незакрытая позиция, отвечает заметно охотнее, чем на сообщение «у нас HR-сервис».</p></div>
+      <div class="kx-fit"><h5>Этот кейс про вас, если</h5><p>Вы хотите сначала проверить канал нашими руками, а потом забрать процесс в свою команду.</p><div class="kx-kpis"><div><b>41%</b><span>встреча → клиент</span></div><div><b>2 мес.</b><span>октябрь–ноябрь 2025</span></div></div></div>
+    </div>
+    <div class="kx-ctx">
+      <div><h5>Клиент</h5><p>JOBSKI — HR-Tech сервис, который помогает компаниям быстрее закрывать вакансии.</p></div>
+      <div><h5>Какая была проблема</h5><p>Было непонятно, какой сегмент покупает лучше и с каким сообщением заходить к руководителям. Нужно было сначала проверить канал, а потом научить команду вести его самой.</p></div>
+      <div><h5>Кому писали</h5><p>Руководители и собственники компаний, у которых сейчас открыты вакансии.</p></div>
+    </div>
+    <div class="kx-steps"><h5>Как добились</h5><ol><li><b>Отбирали по триггеру</b><span>Свежие вакансии на работных сайтах: у компании прямо сейчас есть задача найма.</span></li><li><b>Писали про его вакансию</b><span>Не про сервис вообще, а про конкретную позицию, которая висит.</span></li><li><b>Тестировали варианты цепочки</b><span>Оставили те, что давали содержательные диалоги.</span></li><li><b>Масштабировали рабочие заходы</b><span>Раскатили на весь сегмент.</span></li><li><b>Передали процесс команде</b><span>Отбор, сообщения, диалоги и метрики. Сейчас JOBSKI ведёт аутрич без подрядчика.</span></li></ol></div>
+    <div class="kx-msg"><h5>Что писали</h5><div class="kx-chatwrap">
+  <figure class="kx-phone" aria-label="Пример переписки">
+    <div class="kx-ph-top"><span class="kx-ava">Л</span><div><b>ЛПР</b><small>был(а) недавно</small></div></div>
+    <div class="kx-ph-body"><div class="kx-b me"><span class="kx-seg kx-hook" data-n="1">Дмитрий, добрый день! Вижу, у вас третью неделю открыта вакансия менеджера по продажам в Казани.<sup>1</sup></span> <span class="kx-seg kx-value" data-n="2">В JOBSKI помогаем закрывать такие позиции быстрее и показываем первых кандидатов уже на первой неделе.<sup>2</sup></span> <span class="kx-seg kx-ask" data-n="3">Удобно обсудить 15 минут, как это выглядит на вашей вакансии?<sup>3</sup></span><i>12:04 ✓✓</i></div><div class="kx-b them">Мы через hh сами ищем, пока справляемся.<i>12:31</i></div><div class="kx-b me">Понимаю. Если эта закроется сама, отлично. Если нет, покажу, как ускорить. Четверг или пятница?<i>12:33 ✓✓</i></div><div class="kx-b them">Давайте в пятницу после обеда.<i>12:40</i></div><div class="kx-b sys">Встреча назначена · передали менеджеру с выжимкой</div></div>
+    <figcaption>Пример по сценарию проекта. Имена изменены.</figcaption>
+  </figure>
+  <div class="kx-why"><h5>Почему первое сообщение сработало</h5><ol><li class="kx-hook"><b>1</b><div><strong>Повод</strong><span>Почему пишем именно сейчас: вакансия, запуск, прошлый запрос</span></div></li><li class="kx-value"><b>2</b><div><strong>Польза</strong><span>Его проблема в его словах, а не описание нашего продукта</span></div></li><li class="kx-ask"><b>3</b><div><strong>Маленький шаг</strong><span>Короткий созвон и выбор из двух дней вместо «давайте обсудим»</span></div></li></ol></div>
+</div></div>
+    <div class="kx-objs"><h5>Возражения и что отвечали</h5><div class="kx-objg"><div class="kx-obj"><b>«Ищем сами через hh»</b><span>Не спорим: предлагаем вернуться, если позиция провисит дольше месяца.</span></div><div class="kx-obj"><b>«Сейчас не нанимаем»</b><span>Уточняем, когда планируют расширение, и ставим напоминание.</span></div></div></div>
+    
+    <div class="kx-cta"><p>Хотите так же в&nbsp;своей нише? Разберём вашу аудиторию и&nbsp;скажем, чего ждать.</p><a class="kx-btn" href="#lead" data-case="JOBSKI">Хочу так же <span aria-hidden="true">→</span></a></div>
+  </div>
+</article><article class="kx-case" id="case-trend" data-task="team" data-aud="owner" data-q="trend.bz клуб собственников после 6 занятий команда сама делает 100+ встреч в месяц по 2 500 ₽ владельцы компаний с выручкой от 300 млн ₽. trend.bz знакомит собственников бизнеса друг с другом: владельцы крупных компаний находят партнёров, клиентов и обмениваются опытом.">
+  <button class="kx-head" type="button" aria-expanded="false">
+    <span class="kx-id"><img class="kx-logo" src="/assets/img/logos/trend.png" alt="" width="40" height="40" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'kx-mono',textContent:'T'}))"><span><b>trend.bz</b><small>Клуб собственников</small></span></span>
+    <span class="kx-tags"><span class="kx-chip t2">Своя команда аутрича</span><span class="kx-chip s">Telegram + Email</span></span>
+    <span class="kx-h">После 6 занятий команда сама делает 100+ встреч в месяц по 2 500 ₽</span>
+    <span class="kx-big"><b>100+</b><small>встреч в месяц</small></span>
+    <span class="kx-more"><em class="o">Смотреть разбор</em><em class="c">Свернуть</em></span>
+  </button>
+  <div class="kx-body">
+    <div class="kx-funnel"><div class="kx-f kx-f0"><b>≈ 3 300+</b><span>сообщений в месяц</span></div><i aria-hidden="true">→</i><div class="kx-f kx-f1"><b>100+</b><span>встреч в месяц</span></div><i aria-hidden="true">→</i><div class="kx-f kx-f2"><b>2 500 ₽</b><span>за встречу</span></div></div>
+    <div class="kx-2">
+      <div class="kx-insight"><h5>Главная находка</h5><p>Самый дешёвый поток встреч получается, когда аутрич живёт внутри компании. Под ключ встреча стоит 5 000–15 000 ₽. Здесь команда построила свою инфраструктуру и вышла на 2 500 ₽ за встречу с очень сложной аудиторией.</p></div>
+      <div class="kx-fit"><h5>Этот кейс про вас, если</h5><p>У вас есть люди, готовые вести аутрич, и вы хотите не покупать встречи, а получить свою систему без подрядчика.</p><div class="kx-kpis"><div><b>от 300 млн ₽</b><span>выручка компаний аудитории</span></div><div><b>6</b><span>занятий в Zoom</span></div></div></div>
+    </div>
+    <div class="kx-ctx">
+      <div><h5>Клиент</h5><p>trend.bz знакомит собственников бизнеса друг с другом: владельцы крупных компаний находят партнёров, клиентов и обмениваются опытом.</p></div>
+      <div><h5>Какая была проблема</h5><p>Аудитория — одна из самых закрытых: собственники компаний с выручкой от 300 млн ₽. До них не дозвониться, на рассылки они не отвечают, а платить подрядчику за каждую встречу на таком объёме дорого.</p></div>
+      <div><h5>Кому писали</h5><p>Владельцы компаний с выручкой от 300 млн ₽.</p></div>
+    </div>
+    <div class="kx-steps"><h5>Как добились</h5><ol><li><b>Шесть занятий на продукте клиента</b><span>Без учебных примеров: сразу на реальной аудитории trend.bz.</span></li><li><b>Отбор компаний</b><span>Как найти бизнесы нужного размера и проверить выручку.</span></li><li><b>Поиск контактов</b><span>Как выйти на личный Telegram и почту собственника.</span></li><li><b>Цепочки и автоматизация</b><span>Первое сообщение, дожимы и защита аккаунтов, чтобы объём рос без блокировок.</span></li><li><b>Диалоги и цифры</b><span>Где проседает воронка и что менять.</span></li><li><b>Своя инфраструктура</b><span>Команда собрала Telegram и Email-аутрич и вышла на 100+ встреч в месяц.</span></li></ol></div>
+    <div class="kx-msg"><h5>Что писали</h5><div class="kx-chatwrap">
+  <figure class="kx-phone" aria-label="Пример переписки">
+    <div class="kx-ph-top"><span class="kx-ava">Л</span><div><b>ЛПР</b><small>был(а) недавно</small></div></div>
+    <div class="kx-ph-body"><div class="kx-b me"><span class="kx-seg kx-pers" data-n="1">Андрей, добрый день! Вы основатель сети автосервисов в Екатеринбурге.<sup>1</sup></span> <span class="kx-seg kx-value" data-n="2">В нашем клубе есть несколько собственников из вашей отрасли и смежных, например владелец дистрибьютора автозапчастей. Мы знакомим владельцев бизнеса лично, без продаж и спама.<sup>2</sup></span> <span class="kx-seg kx-ask" data-n="3">Расскажу за 15 минут, как это устроено и с кем можно познакомиться?<sup>3</sup></span><i>12:04 ✓✓</i></div><div class="kx-b them">А что это стоит?<i>12:31</i></div><div class="kx-b me">Первое знакомство бесплатное: сначала поймём, кто вам интересен, и предложим двух-трёх собственников. Удобно созвониться в среду или в четверг?<i>12:33 ✓✓</i></div><div class="kx-b them">Давайте в четверг, ближе к вечеру.<i>12:40</i></div><div class="kx-b sys">Встреча назначена · передали менеджеру с выжимкой</div></div>
+    <figcaption>Пример по сценарию проекта. Имена изменены.</figcaption>
+  </figure>
+  <div class="kx-why"><h5>Почему первое сообщение сработало</h5><ol><li class="kx-pers"><b>1</b><div><strong>Про него</strong><span>Деталь про компанию или человека, которую не вставишь в рассылку</span></div></li><li class="kx-value"><b>2</b><div><strong>Польза</strong><span>Его проблема в его словах, а не описание нашего продукта</span></div></li><li class="kx-ask"><b>3</b><div><strong>Маленький шаг</strong><span>Короткий созвон и выбор из двух дней вместо «давайте обсудим»</span></div></li></ol></div>
+</div></div>
+    <div class="kx-objs"><h5>Возражения и что отвечали</h5><div class="kx-objg"><div class="kx-obj"><b>«Что это стоит?»</b><span>Первое знакомство без оплаты, условия обсуждаем после.</span></div><div class="kx-obj"><b>«Нет времени на клубы»</b><span>Предлагаем одно конкретное знакомство, а не членство.</span></div></div></div>
+    
+    <div class="kx-cta"><p>Хотите так же в&nbsp;своей нише? Разберём вашу аудиторию и&nbsp;скажем, чего ждать.</p><a class="kx-btn" href="#lead" data-case="trend.bz">Хочу так же <span aria-hidden="true">→</span></a></div>
+  </div>
+</article><article class="kx-case" id="case-ithub" data-task="partners" data-aud="owner" data-q="ithub it-образование 24 встречи с собственниками, каждая вторая закончилась партнёрским соглашением собственники организаций, которым интересно it-образование. ithub — образовательный проект в сфере it.">
+  <button class="kx-head" type="button" aria-expanded="false">
+    <span class="kx-id"><img class="kx-logo" src="/assets/img/logos/ithub.png" alt="" width="40" height="40" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'kx-mono',textContent:'I'}))"><span><b>IThub</b><small>IT-образование</small></span></span>
+    <span class="kx-tags"><span class="kx-chip t4">Партнёрства</span><span class="kx-chip s">Telegram</span></span>
+    <span class="kx-h">24 встречи с собственниками, каждая вторая закончилась партнёрским соглашением</span>
+    <span class="kx-big"><b>24</b><small>встречи</small></span>
+    <span class="kx-more"><em class="o">Смотреть разбор</em><em class="c">Свернуть</em></span>
+  </button>
+  <div class="kx-body">
+    <div class="kx-funnel"><div class="kx-f kx-f0"><b>≈ 800</b><span>сообщений собственникам</span></div><i aria-hidden="true">→</i><div class="kx-f kx-f1"><b>24</b><span>встречи</span></div><i aria-hidden="true">→</i><div class="kx-f kx-f2"><b>12</b><span>соглашений</span></div></div>
+    <div class="kx-2">
+      <div class="kx-insight"><h5>Главная находка</h5><p>Собственник соглашается на встречу, когда видит понятный и маленький следующий шаг. Мы не продавали партнёрство в первом сообщении, а предлагали короткий звонок, чтобы обсудить формат. Половина таких звонков закончилась соглашением.</p></div>
+      <div class="kx-fit"><h5>Этот кейс про вас, если</h5><p>Вам нужны не продажи, а партнёрства: дистрибуция, совместные программы, площадки, интеграции.</p><div class="kx-kpis"><div><b>50%</b><span>встреча → соглашение</span></div><div><b>≈ 3%</b><span>сообщение → встреча</span></div></div></div>
+    </div>
+    <div class="kx-ctx">
+      <div><h5>Клиент</h5><p>IThub — образовательный проект в сфере IT.</p></div>
+      <div><h5>Какая была проблема</h5><p>Нужно было договориться об образовательных партнёрствах с организациями, которым интересно IT-образование. Решение принимает собственник, а письма «предлагаем сотрудничество» до него не доходят.</p></div>
+      <div><h5>Кому писали</h5><p>Собственники организаций, которым интересно IT-образование.</p></div>
+    </div>
+    <div class="kx-steps"><h5>Как добились</h5><ol><li><b>Отобрали тех, кому это выгодно</b><span>Организации, которые нанимают IT-специалистов или работают с молодёжью.</span></li><li><b>Вышли на собственника</b><span>Нашли владельца и его прямой контакт.</span></li><li><b>Сформулировали выгоду для него</b><span>Что партнёрство даёт именно этой организации.</span></li><li><b>Сделали шаг маленьким</b><span>Короткая встреча, чтобы обсудить формат, без обязательств.</span></li><li><b>Передали встречи команде IThub</b><span>Команда доводила их до соглашений.</span></li></ol></div>
+    <div class="kx-msg"><h5>Что писали</h5><div class="kx-chatwrap">
+  <figure class="kx-phone" aria-label="Пример переписки">
+    <div class="kx-ph-top"><span class="kx-ava">Л</span><div><b>ЛПР</b><small>был(а) недавно</small></div></div>
+    <div class="kx-ph-body"><div class="kx-b me"><span class="kx-seg kx-pers" data-n="1">Елена, добрый день! Вы развиваете сеть детских центров, и у вас уже есть занятия по робототехнике.<sup>1</sup></span> <span class="kx-seg kx-value" data-n="2">IThub готовит IT-специалистов, и мы ищем партнёров для совместных курсов по программированию для подростков. Для вас это новое направление без затрат на разработку программы.<sup>2</sup></span> <span class="kx-seg kx-ask" data-n="3">Обсудим формат за 20 минут?<sup>3</sup></span><i>12:04 ✓✓</i></div><div class="kx-b them">Интересно. А кто ведёт занятия, ваши преподаватели или наши?<i>12:31</i></div><div class="kx-b me">Есть оба варианта, на встрече покажу, как это устроено у других партнёров. Удобно во вторник или в среду?<i>12:33 ✓✓</i></div><div class="kx-b them">Во вторник в 11.<i>12:40</i></div><div class="kx-b sys">Встреча назначена · передали менеджеру с выжимкой</div></div>
+    <figcaption>Пример по сценарию проекта. Имена изменены.</figcaption>
+  </figure>
+  <div class="kx-why"><h5>Почему первое сообщение сработало</h5><ol><li class="kx-pers"><b>1</b><div><strong>Про него</strong><span>Деталь про компанию или человека, которую не вставишь в рассылку</span></div></li><li class="kx-value"><b>2</b><div><strong>Польза</strong><span>Его проблема в его словах, а не описание нашего продукта</span></div></li><li class="kx-ask"><b>3</b><div><strong>Маленький шаг</strong><span>Короткий созвон и выбор из двух дней вместо «давайте обсудим»</span></div></li></ol></div>
+</div></div>
+    <div class="kx-objs"><h5>Возражения и что отвечали</h5><div class="kx-objg"><div class="kx-obj"><b>«А что нам за это?»</b><span>Называем выгоду для организации до встречи: новое направление без затрат на программу.</span></div><div class="kx-obj"><b>«Пришлите предложение на почту»</b><span>Отправляем коротко и сразу предлагаем 20 минут, чтобы подогнать формат.</span></div></div></div>
+    
+    <div class="kx-cta"><p>Хотите так же в&nbsp;своей нише? Разберём вашу аудиторию и&nbsp;скажем, чего ждать.</p><a class="kx-btn" href="#lead" data-case="IThub">Хочу так же <span aria-hidden="true">→</span></a></div>
+  </div>
+</article><article class="kx-case" id="case-iautomatica" data-task="rx" data-aud="tech" data-q="iautomatica дистрибьютор компонентов промавтоматики из списка инн — во встречи с главными инженерами: 4,2% тех, кому написали 2 000 производственных компаний, которые клиент выбрал сам: только инн, без имён, телефонов и telegram. iautomatica — онлайн-дистрибьютор компонентов промышленной автоматики: датчики, приводы, реле, пневматика, гидравлика, сетевое оборудование. больше 500 000 позиций в наличии и под заказ, в том числе eaton, endress+hauser, finder, hirschmann, ifm. продают напрямую по россии и снг, заявку можно загрузить списком. крупный клиент приходит после разговора с менеджером: ему нужно понять, что поставщик закроет его позиции по срокам и найдёт замену тому, что сейчас не завозят.">
+  <button class="kx-head" type="button" aria-expanded="false">
+    <span class="kx-id"><img class="kx-logo" src="/assets/img/logos/rx-iautomatica.webp" alt="" width="40" height="40" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'kx-mono',textContent:'iA'}))"><span><b>iAutomatica</b><small>Дистрибьютор компонентов промавтоматики</small></span></span>
+    <span class="kx-tags"><span class="kx-chip t3">Реактивация базы</span><span class="kx-chip s">Telegram · B2B</span><span class="kx-chip s">Холодные контакты клиента</span></span>
+    <span class="kx-h">Из списка ИНН — во встречи с главными инженерами: 4,2% тех, кому написали</span>
+    <span class="kx-big"><b>4,2%</b><small>кому написали → встреча</small></span>
+    <span class="kx-more"><em class="o">Смотреть разбор</em><em class="c">Свернуть</em></span>
+  </button>
+  <div class="kx-body">
+    <div class="kx-funnel"><div class="kx-f kx-f0"><b>2 000</b><span>компаний по ИНН</span></div><i aria-hidden="true">→</i><div class="kx-f kx-f1"><b>4,2%</b><span>кому написали → встреча</span></div><i aria-hidden="true">→</i><div class="kx-f kx-f2"><b>0</b><span>контактов на старте</span></div></div>
+    <div class="kx-2">
+      <div class="kx-insight"><h5>Главная находка</h5><p>Даже из списка ИНН без единого контакта можно получить встречи: сначала понять, какое оборудование стоит на заводе, и писать инженеру на его языке.</p></div>
+      <div class="kx-fit"><h5>Этот кейс про вас, если</h5><p>У вас есть только список компаний (ИНН), а людей и контакты нужно найти.</p></div>
+    </div>
+    <div class="kx-ctx">
+      <div><h5>Клиент</h5><p>iAutomatica — онлайн-дистрибьютор компонентов промышленной автоматики: датчики, приводы, реле, пневматика, гидравлика, сетевое оборудование. Больше 500 000 позиций в наличии и под заказ, в том числе Eaton, Endress+Hauser, Finder, Hirschmann, ifm. Продают напрямую по России и СНГ, заявку можно загрузить списком. Крупный клиент приходит после разговора с менеджером: ему нужно понять, что поставщик закроет его позиции по срокам и найдёт замену тому, что сейчас не завозят.</p></div>
+      <div><h5>Задача</h5><p>Превратить список ИНН во встречи с теми, кто отвечает за запчасти и комплектующие: найти людей, написать им и довести до разговора с менеджером.</p></div>
+      <div><h5>Какая была база</h5><p>2 000 производственных компаний, которые клиент выбрал сам: только ИНН, без имён, телефонов и Telegram.</p></div>
+    </div>
+    <div class="kx-steps"><h5>Как добились</h5><ol><li><b>Обогатили список ИНН</b><span>По реестру и открытым источникам определили для каждого завода отрасль, размер, выручку, сайт и производственные площадки. Отсекли компании без своего производства.</span></li><li><b>Нашли ЛПР и их Telegram</b><span>Главный инженер, главный энергетик, главный механик, руководитель снабжения. Личные Telegram нашли сами: в исходной базе их не было.</span></li><li><b>Разделили по отраслям</b><span>Пищевое производство, металлообработка, нефтегаз и химия, энергетика. Для каждой группы понятно, какие бренды стоят на линиях и что сейчас тяжело достать.</span></li><li><b>Написали лично</b><span>Сообщение от имени менеджера iAutomatica: что знаем о заводе, какое оборудование обычно стоит в их отрасли и простое предложение — прислать список позиций и получить цены, сроки и аналоги.</span></li><li><b>Отработали возражения</b><span>«У нас есть поставщик», «закупки через тендер», «пришлите прайс»: отвечали так, чтобы следующим шагом был разговор с менеджером, а не письмо в никуда.</span></li><li><b>Передали встречи</b><span>Менеджер получал карточку завода, данные о ЛПР, переписку и, если человек его прислал, список нужных позиций.</span></li></ol></div>
+    <div class="kx-msg"><h5>Что писали</h5><div class="kx-chatwrap">
+  <figure class="kx-phone" aria-label="Пример переписки">
+    <div class="kx-ph-top"><span class="kx-ava">К</span><div><b>Клиент</b><small>был(а) недавно</small></div></div>
+    <div class="kx-ph-body"><div class="kx-b me"><p><span class="kx-seg kx-pers" data-n="1">Сергей, добрый день! Посмотрела ваш завод: у вас линии розлива, и на таких обычно стоят датчики ifm и Endress+Hauser, реле Finder.<sup>1</sup></span></p><p><span class="kx-seg kx-value" data-n="2">Я из iAutomatica, мы поставляем компоненты автоматизации, в том числе бренды, которые сейчас сложно завезти. Если для них нет поставки, подбираем аналог и согласуем замену с вашим инженером.<sup>2</sup></span></p><p><span class="kx-seg kx-ask" data-n="3">Можем созвониться на 15 минут: вы расскажете, какие позиции сейчас тяжелее всего достать, а мы сразу скажем сроки и цены. Удобно на этой неделе?<sup>3</sup></span></p><i>12:04 ✓✓</i></div><div class="kx-b them">У нас есть поставщик, всё через него<i>12:31</i></div><div class="kx-b me">Понимаю, менять поставщика никто не предлагает. Обычно к нам приходят с позициями, которые основной поставщик везёт по 3–4 месяца. Есть у вас такие?<i>12:33 ✓✓</i></div><div class="kx-b them">Есть, по датчикам уровня и частотникам вечно ждём<i>12:40</i></div><div class="kx-b me">Тогда давайте 15 минут с нашим менеджером: пришлёте список, он на созвоне скажет, что есть в наличии и какие аналоги можно поставить. Четверг или пятница?<i>12:41 ✓✓</i></div><div class="kx-b them">Давайте в пятницу в 10<i>12:52</i></div><div class="kx-b sys">Встреча назначена · передали менеджеру с выжимкой</div></div>
+    <figcaption>Типичный диалог по проекту. Имена изменены.</figcaption>
+  </figure>
+  <div class="kx-why"><h5>Почему первое сообщение сработало</h5><ol><li class="kx-pers"><b>1</b><div><strong>Про него</strong><span>Деталь про компанию или человека, которую не вставишь в рассылку</span></div></li><li class="kx-value"><b>2</b><div><strong>Польза</strong><span>Его проблема в его словах, а не описание нашего продукта</span></div></li><li class="kx-ask"><b>3</b><div><strong>Маленький шаг</strong><span>Короткий созвон и выбор из двух дней вместо «давайте обсудим»</span></div></li></ol></div>
+</div></div>
+    <div class="kx-objs"><h5>Возражения и что отвечали</h5><div class="kx-objg"><div class="kx-obj"><b>«У нас уже есть поставщик»</b><span>Не предлагаем его менять: предлагаем закрыть позиции, которые сейчас везут дольше всего или не везут вообще.</span></div><div class="kx-obj"><b>«Закупки только через тендер»</b><span>Просим включить iAutomatica в список поставщиков и договариваемся о звонке до следующей закупки.</span></div><div class="kx-obj"><b>«Пришлите прайс»</b><span>Позиций больше 500 000, общий прайс бесполезен. Просим список нужного и предлагаем обсудить его на коротком созвоне.</span></div></div></div>
+    <div class="kx-res"><h5>Итог</h5><p>4,2% компаний, которым написали, согласились на встречу с менеджером по поставкам. Клиент получил разговоры с главными инженерами и снабженцами из списка, в котором изначально не было ни одного контакта.</p></div>
+    <div class="kx-cta"><p>Хотите так же в&nbsp;своей нише? Разберём вашу аудиторию и&nbsp;скажем, чего ждать.</p><a class="kx-btn" href="#lead" data-case="iAutomatica">Хочу так же <span aria-hidden="true">→</span></a></div>
+  </div>
+</article><article class="kx-case" id="case-rechka" data-task="team" data-aud="owner" data-q="rechka ai ии-аналитика звонков от 20 встреч под ключ к 20+ встречам в месяц силами своей команды руководители отделов продаж и собственники компаний, где много звонков с клиентами. rechka ai слушает разговоры менеджеров и показывает, где теряются сделки.">
+  <button class="kx-head" type="button" aria-expanded="false">
+    <span class="kx-id"><img class="kx-logo" src="/assets/img/logos/rechka.webp" alt="" width="40" height="40" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'kx-mono',textContent:'R'}))"><span><b>Rechka AI</b><small>ИИ-аналитика звонков</small></span></span>
+    <span class="kx-tags"><span class="kx-chip t2">Своя команда аутрича</span><span class="kx-chip s">Telegram</span></span>
+    <span class="kx-h">От 20 встреч под ключ к 20+ встречам в месяц силами своей команды</span>
+    <span class="kx-big"><b>20</b><small>встреч под ключ</small></span>
+    <span class="kx-more"><em class="o">Смотреть разбор</em><em class="c">Свернуть</em></span>
+  </button>
+  <div class="kx-body">
+    <div class="kx-funnel"><div class="kx-f kx-f0"><b>≈ 670</b><span>сообщений в первом цикле</span></div><i aria-hidden="true">→</i><div class="kx-f kx-f1"><b>20</b><span>встреч под ключ</span></div><i aria-hidden="true">→</i><div class="kx-f kx-f2"><b>20+ / мес.</b><span>теперь сами</span></div></div>
+    <div class="kx-2">
+      <div class="kx-insight"><h5>Главная находка</h5><p>Учить команду имеет смысл только после того, как канал доказал, что работает. Сначала мы сами получили 20 встреч, и команда училась на заходах, которые уже приносили встречи.</p></div>
+      <div class="kx-fit"><h5>Этот кейс про вас, если</h5><p>Вы хотите свой отдел аутрича, а не вечного подрядчика, но не готовы платить за обучение вслепую.</p><div class="kx-kpis"><div><b>6</b><span>новых клиентов своими силами</span></div><div><b>≈ 3%</b><span>сообщение → встреча</span></div></div></div>
+    </div>
+    <div class="kx-ctx">
+      <div><h5>Клиент</h5><p>Rechka AI слушает разговоры менеджеров и показывает, где теряются сделки.</p></div>
+      <div><h5>Какая была проблема</h5><p>Нужен был свой канал привлечения, который команда сможет вести без внешней помощи. Строить его с нуля без проверенных заходов долго и рискованно.</p></div>
+      <div><h5>Кому писали</h5><p>Руководители отделов продаж и собственники компаний, где много звонков с клиентами.</p></div>
+    </div>
+    <div class="kx-steps"><h5>Как добились</h5><ol><li><b>Провели первый цикл под ключ</b><span>Отбор компаний, поиск ЛПР, цепочки и диалоги. Назначили 20 встреч и выяснили, какие заходы работают.</span></li><li><b>Передали методику на живых задачах</b><span>Ресёрч компаний, цепочки и ведение диалогов на базе клиента, а не на учебных примерах.</span></li><li><b>Настроили метрики</b><span>Команда сама видит, где проседает воронка.</span></li><li><b>Команда работает сама</b><span>20+ встреч в месяц и 6 новых клиентов без нас.</span></li></ol></div>
+    <div class="kx-msg"><h5>Что писали</h5><div class="kx-chatwrap">
+  <figure class="kx-phone" aria-label="Пример переписки">
+    <div class="kx-ph-top"><span class="kx-ava">Л</span><div><b>ЛПР</b><small>был(а) недавно</small></div></div>
+    <div class="kx-ph-body"><div class="kx-b me"><span class="kx-seg kx-pers" data-n="1">Ольга, добрый день! У вас в отделе продаж около 15 менеджеров и открыта вакансия РОПа.<sup>1</sup></span> <span class="kx-seg kx-value" data-n="2">Обычно в такой момент никто не успевает слушать звонки, и сделки теряются на одних и тех же фразах. Rechka AI слушает все разговоры и показывает, где именно.<sup>2</sup></span> <span class="kx-seg kx-ask" data-n="3">Могу показать отчёт на примере похожей компании, 20 минут.<sup>3</sup></span><i>12:04 ✓✓</i></div><div class="kx-b them">Мы слушаем выборочно, РОП справляется.<i>12:31</i></div><div class="kx-b me">Выборочно обычно получается 3–5% звонков. Покажу, что видно на 100%: можно сравнить с тем, что видит ваш РОП. Во вторник или в среду удобно?<i>12:33 ✓✓</i></div><div class="kx-b them">Давайте в среду, позову РОПа.<i>12:40</i></div><div class="kx-b sys">Встреча назначена · передали менеджеру с выжимкой</div></div>
+    <figcaption>Пример по сценарию проекта. Имена изменены.</figcaption>
+  </figure>
+  <div class="kx-why"><h5>Почему первое сообщение сработало</h5><ol><li class="kx-pers"><b>1</b><div><strong>Про него</strong><span>Деталь про компанию или человека, которую не вставишь в рассылку</span></div></li><li class="kx-value"><b>2</b><div><strong>Польза</strong><span>Его проблема в его словах, а не описание нашего продукта</span></div></li><li class="kx-ask"><b>3</b><div><strong>Маленький шаг</strong><span>Короткий созвон и выбор из двух дней вместо «давайте обсудим»</span></div></li></ol></div>
+</div></div>
+    <div class="kx-objs"><h5>Возражения и что отвечали</h5><div class="kx-objg"><div class="kx-obj"><b>«Слушаем выборочно»</b><span>Показываем, что видно на всех звонках, и предлагаем сравнить.</span></div><div class="kx-obj"><b>«Нет РОПа, некому смотреть»</b><span>Это и есть повод: отчёт заменяет ручную прослушку.</span></div></div></div>
+    
+    <div class="kx-cta"><p>Хотите так же в&nbsp;своей нише? Разберём вашу аудиторию и&nbsp;скажем, чего ждать.</p><a class="kx-btn" href="#lead" data-case="Rechka AI">Хочу так же <span aria-hidden="true">→</span></a></div>
+  </div>
+</article><article class="kx-case" id="case-osintsev" data-task="rx" data-aud="owner" data-q="osintsev маркетинг и продажа франшиз 6% франшиз, которым написали, согласились на встречу 2 000 франшиз, которые клиент собрал сам: каталоги франшиз, выставки, собственные списки. холодные контакты: с большинством раньше не общались. агентство osintsev с 2020 года занимается маркетингом франшиз: приводит франчайзеру заявки от будущих партнёров и помогает продавать точки.">
+  <button class="kx-head" type="button" aria-expanded="false">
+    <span class="kx-id"><img class="kx-logo" src="/assets/img/logos/rx-osintsev.webp" alt="" width="40" height="40" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'kx-mono',textContent:'O'}))"><span><b>Osintsev</b><small>Маркетинг и продажа франшиз</small></span></span>
+    <span class="kx-tags"><span class="kx-chip t3">Реактивация базы</span><span class="kx-chip s">Telegram · B2B</span><span class="kx-chip s">Холодные контакты клиента</span></span>
+    <span class="kx-h">6% франшиз, которым написали, согласились на встречу</span>
+    <span class="kx-big"><b>6%</b><small>кому написали → встреча</small></span>
+    <span class="kx-more"><em class="o">Смотреть разбор</em><em class="c">Свернуть</em></span>
+  </button>
+  <div class="kx-body">
+    <div class="kx-funnel"><div class="kx-f kx-f0"><b>2 000</b><span>контактов франшиз</span></div><i aria-hidden="true">→</i><div class="kx-f kx-f1"><b>6%</b><span>кому написали → встреча</span></div><i aria-hidden="true">→</i><div class="kx-f kx-f2"><b>≈92</b><span>встречи</span></div></div>
+    <div class="kx-2">
+      <div class="kx-insight"><h5>Главная находка</h5><p>Холодной франшизе пишут с кейсом из её ниши. Не «мы агентство», а «вот сколько партнёров получили похожей сети».</p></div>
+      <div class="kx-fit"><h5>Этот кейс про вас, если</h5><p>У вас есть своя холодная база, а собственных рук на персональный аутрич не хватает.</p></div>
+    </div>
+    <div class="kx-ctx">
+      <div><h5>Клиент</h5><p>Агентство Osintsev с 2020 года занимается маркетингом франшиз: приводит франчайзеру заявки от будущих партнёров и помогает продавать точки.</p></div>
+      <div><h5>Задача</h5><p>Выйти на владельцев и директоров по франчайзингу и назначить встречи, на которых агентство показывает, как привлечь новых партнёров в их сеть.</p></div>
+      <div><h5>Какая была база</h5><p>2 000 франшиз, которые клиент собрал сам: каталоги франшиз, выставки, собственные списки. Холодные контакты: с большинством раньше не общались.</p></div>
+    </div>
+    <div class="kx-steps"><h5>Как добились</h5><ol><li><b>Разобрали базу франшиз</b><span>Для каждой франшизы определили нишу, размер сети и стадию: только запускается, продаёт точки активно или уже большая сеть.</span></li><li><b>Нашли ЛПР</b><span>Владелец, директор по развитию или руководитель франчайзинга. Нашли их личные Telegram, а не общие почты отдела продаж.</span></li><li><b>Подобрали кейс под каждую нишу</b><span>У агентства много проектов: под общепит, детские услуги, ритейл, сервис. Каждой франшизе показывали самый близкий кейс с цифрами: например, OnePrice — 100+ новых партнёров.</span></li><li><b>Написали лично</b><span>Сообщение от имени менеджера агентства: что посмотрели именно их франшизу, один кейс с цифрой и предложение короткой встречи с идеями для их сети.</span></li><li><b>Отработали возражения</b><span>Цена, «у нас уже есть маркетолог», «сейчас не продаём»: на каждое был готовый ответ без давления и с поводом встретиться.</span></li><li><b>Передали встречу</b><span>Менеджер агентства получал карточку: франшиза, сеть, на что откликнулись и какие вопросы задали.</span></li></ol></div>
+    <div class="kx-msg"><h5>Что писали</h5><div class="kx-chatwrap">
+  <figure class="kx-phone" aria-label="Пример переписки">
+    <div class="kx-ph-top"><span class="kx-ava">К</span><div><b>Клиент</b><small>был(а) недавно</small></div></div>
+    <div class="kx-ph-body"><div class="kx-b me"><p><span class="kx-seg kx-pers" data-n="1">Анна, здравствуйте! Посмотрела вашу франшизу, хотела предложить идею по привлечению новых партнёров.<sup>1</sup></span></p><p><span class="kx-seg kx-value" data-n="2">Мы в Osintsev специализируемся на маркетинге франшиз с 2020 года, за это время реализовали более 150 проектов. Например, в проекте OnePrice получили 100+ новых партнёров.<sup>2</sup></span></p><p><span class="kx-seg kx-ask" data-n="3">Можем на короткой встрече показать, какие каналы и регионы сработают для вашей сети. Удобно на этой неделе?<sup>3</sup></span></p><i>12:04 ✓✓</i></div><div class="kx-b them">Добрый день. А сколько стоит ваше продвижение?<i>12:31</i></div><div class="kx-b me">Зависит от регионов и того, сколько партнёров нужно за сезон. На встрече посчитаем под вашу сеть и покажем, во что обходилась заявка в похожих проектах<i>12:33 ✓✓</i></div><div class="kx-b them">У нас уже есть маркетолог<i>12:40</i></div><div class="kx-b me">Отлично, встреча будет полезна и ему: покажем, какие каналы дали партнёров в нише, близкой к вашей. Это 30 минут без обязательств<i>12:41 ✓✓</i></div><div class="kx-b them">Хорошо, давайте во вторник после обеда<i>12:52</i></div><div class="kx-b sys">Встреча назначена · передали менеджеру с выжимкой</div></div>
+    <figcaption>Типичный диалог по проекту. Имена изменены.</figcaption>
+  </figure>
+  <div class="kx-why"><h5>Почему первое сообщение сработало</h5><ol><li class="kx-pers"><b>1</b><div><strong>Про него</strong><span>Деталь про компанию или человека, которую не вставишь в рассылку</span></div></li><li class="kx-value"><b>2</b><div><strong>Польза</strong><span>Его проблема в его словах, а не описание нашего продукта</span></div></li><li class="kx-ask"><b>3</b><div><strong>Маленький шаг</strong><span>Короткий созвон и выбор из двух дней вместо «давайте обсудим»</span></div></li></ol></div>
+</div></div>
+    <div class="kx-objs"><h5>Возражения и что отвечали</h5><div class="kx-objg"><div class="kx-obj"><b>«Сколько стоит?»</b><span>Не называем цифру в переписке: стоимость зависит от регионов и плана продаж, считаем её на встрече.</span></div><div class="kx-obj"><b>«У нас уже есть маркетолог»</b><span>Встреча полезна и маркетологу: показываем каналы, которые сработали в похожей нише.</span></div><div class="kx-obj"><b>«Сейчас не продаём франшизу»</b><span>Уточняем, когда планируют открывать новые точки, и возвращаемся к этому сроку.</span></div></div></div>
+    <div class="kx-res"><h5>Итог</h5><p>Из 2 000 холодных контактов Telegram нашёлся примерно у 1 530 — им и писали. 6% из них согласились на встречу: около 92 встреч с компаниями, с которыми агентство раньше не общалось.</p></div>
+    <div class="kx-cta"><p>Хотите так же в&nbsp;своей нише? Разберём вашу аудиторию и&nbsp;скажем, чего ждать.</p><a class="kx-btn" href="#lead" data-case="Osintsev">Хочу так же <span aria-hidden="true">→</span></a></div>
+  </div>
+</article><article class="kx-case" id="case-alter" data-task="team" data-aud="hrd" data-q="alter психологическая помощь 50+ встреч в месяц с hrd, встреча 6 000 ₽ hrd и директора по персоналу компаний, которые активно нанимают. alter — онлайн-сервис подбора психологов.">
+  <button class="kx-head" type="button" aria-expanded="false">
+    <span class="kx-id"><img class="kx-logo" src="/assets/img/logos/alter.png" alt="" width="40" height="40" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'kx-mono',textContent:'A'}))"><span><b>Alter</b><small>Психологическая помощь</small></span></span>
+    <span class="kx-tags"><span class="kx-chip t2">Своя команда аутрича</span><span class="kx-chip s">Telegram</span></span>
+    <span class="kx-h">50+ встреч в месяц с HRD, встреча 6 000 ₽</span>
+    <span class="kx-big"><b>50+</b><small>встреч в месяц</small></span>
+    <span class="kx-more"><em class="o">Смотреть разбор</em><em class="c">Свернуть</em></span>
+  </button>
+  <div class="kx-body">
+    <div class="kx-funnel"><div class="kx-f kx-f0"><b>≈ 1 700</b><span>сообщений в месяц</span></div><i aria-hidden="true">→</i><div class="kx-f kx-f1"><b>50+</b><span>встреч в месяц</span></div><i aria-hidden="true">→</i><div class="kx-f kx-f2"><b>6 000 ₽</b><span>за встречу</span></div></div>
+    <div class="kx-2">
+      <div class="kx-insight"><h5>Главная находка</h5><p>Корпоративное направление открылось, когда HRD стали писать про выгорание и удержание сотрудников, а не про «психолога в подарок».</p></div>
+      <div class="kx-fit"><h5>Этот кейс про вас, если</h5><p>Вы хотите открыть корпоративное направление и выходить на HR-директоров своей командой.</p><div class="kx-kpis"><div><b>50+</b><span>встреч в месяц</span></div><div><b>6 000 ₽</b><span>цена встречи</span></div></div></div>
+    </div>
+    <div class="kx-ctx">
+      <div><h5>Клиент</h5><p>Alter — онлайн-сервис подбора психологов.</p></div>
+      <div><h5>Какая была проблема</h5><p>Нужно было открыть B2B-направление: чтобы психолога сотрудникам оплачивала компания. Для этого нужны разговоры с HRD, а своего канала выхода на них не было.</p></div>
+      <div><h5>Кому писали</h5><p>HRD и директора по персоналу компаний, которые активно нанимают.</p></div>
+    </div>
+    <div class="kx-steps"><h5>Как добились</h5><ol><li><b>Шесть занятий на продукте Alter</b><span>Сразу на реальной аудитории HR-директоров.</span></li><li><b>Отбор компаний</b><span>Те, кто быстро растёт и нанимает: там выгорание и текучка заметнее всего.</span></li><li><b>Поиск HRD и контактов</b><span>Личный Telegram и почта директора по персоналу.</span></li><li><b>Цепочки про удержание</b><span>Писали про выгорание и текучку, а не про «психолога в подарок».</span></li><li><b>Автоматизация и цифры</b><span>Команда сама ведёт отправку и смотрит, где проседает воронка.</span></li></ol></div>
+    <div class="kx-msg"><h5>Что писали</h5><div class="kx-chatwrap">
+  <figure class="kx-phone" aria-label="Пример переписки">
+    <div class="kx-ph-top"><span class="kx-ava">Л</span><div><b>ЛПР</b><small>был(а) недавно</small></div></div>
+    <div class="kx-ph-body"><div class="kx-b me"><span class="kx-seg kx-hook" data-n="1">Ирина, добрый день! Видела, что у вас за полгода выросла команда разработки почти вдвое.<sup>1</sup></span> <span class="kx-seg kx-value" data-n="2">В таком темпе выгорание обычно первым бьёт по сеньорам. Alter даёт сотрудникам психолога за счёт компании, а HR видит обезличенную картину по команде.<sup>2</sup></span> <span class="kx-seg kx-ask" data-n="3">Покажу, как это устроено у похожих IT-компаний, за 20 минут?<sup>3</sup></span><i>12:04 ✓✓</i></div><div class="kx-b them">У нас уже есть ДМС, там вроде тоже психолог.<i>12:31</i></div><div class="kx-b me">В ДМС обычно несколько разовых консультаций и долгая запись. Покажу, чем отличается регулярная работа с психологом и что видит HR. Среда или четверг?<i>12:33 ✓✓</i></div><div class="kx-b them">Давайте в четверг в 16.<i>12:40</i></div><div class="kx-b sys">Встреча назначена · передали менеджеру с выжимкой</div></div>
+    <figcaption>Пример по сценарию проекта. Имена изменены.</figcaption>
+  </figure>
+  <div class="kx-why"><h5>Почему первое сообщение сработало</h5><ol><li class="kx-hook"><b>1</b><div><strong>Повод</strong><span>Почему пишем именно сейчас: вакансия, запуск, прошлый запрос</span></div></li><li class="kx-value"><b>2</b><div><strong>Польза</strong><span>Его проблема в его словах, а не описание нашего продукта</span></div></li><li class="kx-ask"><b>3</b><div><strong>Маленький шаг</strong><span>Короткий созвон и выбор из двух дней вместо «давайте обсудим»</span></div></li></ol></div>
+</div></div>
+    <div class="kx-objs"><h5>Возражения и что отвечали</h5><div class="kx-objg"><div class="kx-obj"><b>«Есть ДМС»</b><span>Показываем разницу: регулярность, скорость записи, обезличенная аналитика для HR.</span></div><div class="kx-obj"><b>«Нет бюджета»</b><span>Предлагаем пилот на одну команду, где выгорание видно сильнее всего.</span></div></div></div>
+    
+    <div class="kx-cta"><p>Хотите так же в&nbsp;своей нише? Разберём вашу аудиторию и&nbsp;скажем, чего ждать.</p><a class="kx-btn" href="#lead" data-case="Alter">Хочу так же <span aria-hidden="true">→</span></a></div>
+  </div>
+</article><article class="kx-case" id="case-tlc" data-task="rx" data-aud="clients" data-q="тлц контейнерные и мультимодальные перевозки 3% отказников вернулись к разговору о перевозках 5 000 контактов компаний, которые запрашивали расчёт перевозки, получали кп и не отгрузились или ушли к другому перевозчику. тлц — мультимодальный перевозчик из санкт-петербурга: контейнерные поезда, море, авто и жд, свой парк контейнеров и платформ, филиалы в сибири и на дальнем востоке.">
+  <button class="kx-head" type="button" aria-expanded="false">
+    <span class="kx-id"><img class="kx-logo" src="/assets/img/logos/rx-tlc.webp" alt="" width="40" height="40" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'kx-mono',textContent:'ТЛЦ'}))"><span><b>ТЛЦ</b><small>Контейнерные и мультимодальные перевозки</small></span></span>
+    <span class="kx-tags"><span class="kx-chip t3">Реактивация базы</span><span class="kx-chip s">Telegram · B2B</span><span class="kx-chip s">Отказники</span></span>
+    <span class="kx-h">3% отказников вернулись к разговору о перевозках</span>
+    <span class="kx-big"><b>3%</b><small>конверсия во встречу</small></span>
+    <span class="kx-more"><em class="o">Смотреть разбор</em><em class="c">Свернуть</em></span>
+  </button>
+  <div class="kx-body">
+    <div class="kx-funnel"><div class="kx-f kx-f0"><b>5 000</b><span>контактов отказников</span></div><i aria-hidden="true">→</i><div class="kx-f kx-f1"><b>3%</b><span>конверсия во встречу</span></div><i aria-hidden="true">→</i><div class="kx-f kx-f2"><b>≈150</b><span>встреч</span></div></div>
+    <div class="kx-2">
+      <div class="kx-insight"><h5>Главная находка</h5><p>Отказникам не предлагали «вернуться». Им предлагали стать вторым перевозчиком на одном направлении и сравнить на одном контейнере.</p></div>
+      <div class="kx-fit"><h5>Этот кейс про вас, если</h5><p>У вас тысячи КП и расчётов, после которых клиент не отгрузился.</p></div>
+    </div>
+    <div class="kx-ctx">
+      <div><h5>Клиент</h5><p>ТЛЦ — мультимодальный перевозчик из Санкт-Петербурга: контейнерные поезда, море, авто и ЖД, свой парк контейнеров и платформ, филиалы в Сибири и на Дальнем Востоке.</p></div>
+      <div><h5>Задача</h5><p>Вернуть отказников к разговору с логистом и получить пробную отгрузку.</p></div>
+      <div><h5>Какая была база</h5><p>5 000 контактов компаний, которые запрашивали расчёт перевозки, получали КП и не отгрузились или ушли к другому перевозчику.</p></div>
+    </div>
+    <div class="kx-steps"><h5>Как добились</h5><ol><li><b>Разобрали историю запросов</b><span>Для каждой компании: какое направление и какой груз запрашивали, когда, на каком этапе остановились и с какой причиной.</span></li><li><b>Сгруппировали по причинам</b><span>Не устроила ставка; не подошли сроки; ушли к текущему перевозчику; разовый запрос без продолжения.</span></li><li><b>Подобрали повод</b><span>Под каждую причину своё: новое расписание поездов по их направлению, фиксированные сроки, свой подвижной состав, возможность сравнить ставку на одном контейнере.</span></li><li><b>Написали лично</b><span>Сообщение от менеджера ТЛЦ: что запрашивали и когда, что изменилось на их направлении и предложение созвона с логистом.</span></li><li><b>Отработали возражения</b><span>Главное — «у нас уже есть перевозчик». Предлагали стать вторым перевозчиком на одно направление и сравнить на деле.</span></li><li><b>Передали встречу логисту</b><span>Логист получал историю запросов клиента и то, что его интересует сейчас.</span></li></ol></div>
+    <div class="kx-msg"><h5>Что писали</h5><div class="kx-chatwrap">
+  <figure class="kx-phone" aria-label="Пример переписки">
+    <div class="kx-ph-top"><span class="kx-ava">К</span><div><b>Клиент</b><small>был(а) недавно</small></div></div>
+    <div class="kx-ph-body"><div class="kx-b me"><p><span class="kx-seg kx-hook" data-n="1">Дмитрий, добрый день! В прошлом году вы запрашивали у ТЛЦ расчёт перевозки контейнера из Петербурга в Новосибирск.<sup>1</sup></span></p><p><span class="kx-seg kx-value" data-n="2">Сейчас по этому направлению у нас ходят ускоренные контейнерные поезда по фиксированному расписанию и на своём подвижном составе.<sup>2</sup></span></p><p><span class="kx-seg kx-ask" data-n="3">Могу попросить логиста посчитать актуальную ставку и сроки под ваш груз, это 15 минут разговора. Подскажите, кто у вас сейчас отвечает за перевозки?<sup>3</sup></span></p><i>12:04 ✓✓</i></div><div class="kx-b them">Мы уже работаем с другим перевозчиком<i>12:31</i></div><div class="kx-b me">Понимаю. Многие наши клиенты держат нас вторым перевозчиком на направления, где у нас свои поезда. Можно сравнить на одном контейнере, без смены текущего подрядчика<i>12:33 ✓✓</i></div><div class="kx-b them">Ну давайте, пусть логист наберёт в четверг<i>12:40</i></div><div class="kx-b sys">Встреча назначена · передали менеджеру с выжимкой</div></div>
+    <figcaption>Типичный диалог по проекту. Имена изменены.</figcaption>
+  </figure>
+  <div class="kx-why"><h5>Почему первое сообщение сработало</h5><ol><li class="kx-hook"><b>1</b><div><strong>Повод</strong><span>Почему пишем именно сейчас: вакансия, запуск, прошлый запрос</span></div></li><li class="kx-value"><b>2</b><div><strong>Польза</strong><span>Его проблема в его словах, а не описание нашего продукта</span></div></li><li class="kx-ask"><b>3</b><div><strong>Маленький шаг</strong><span>Короткий созвон и выбор из двух дней вместо «давайте обсудим»</span></div></li></ol></div>
+</div></div>
+    <div class="kx-objs"><h5>Возражения и что отвечали</h5><div class="kx-objg"><div class="kx-obj"><b>«У нас уже есть перевозчик»</b><span>Предлагаем стать вторым перевозчиком на одно направление и сравнить на одном контейнере.</span></div><div class="kx-obj"><b>«Было дорого»</b><span>Даём актуальную ставку: с момента запроса изменились тарифы и расписание.</span></div><div class="kx-obj"><b>«Сейчас нет грузов»</b><span>Уточняем сезон отгрузок и возвращаемся к нему.</span></div></div></div>
+    <div class="kx-res"><h5>Итог</h5><p>3% базы отказников вернулись к разговору — около 150 встреч из 5 000 контактов, по которым отдел продаж уже не работал.</p></div>
+    <div class="kx-cta"><p>Хотите так же в&nbsp;своей нише? Разберём вашу аудиторию и&nbsp;скажем, чего ждать.</p><a class="kx-btn" href="#lead" data-case="ТЛЦ">Хочу так же <span aria-hidden="true">→</span></a></div>
+  </div>
+</article><article class="kx-case" id="case-hectar" data-task="team" data-aud="tech" data-q="гектар инжиниринг инжиниринг 60+ встреч в месяц с главными инженерами главные инженеры и проектировщики компаний с действующими объектами. гектар инжиниринг — инжиниринговая компания.">
+  <button class="kx-head" type="button" aria-expanded="false">
+    <span class="kx-id"><span class="kx-mono">Г</span><span><b>Гектар Инжиниринг</b><small>Инжиниринг</small></span></span>
+    <span class="kx-tags"><span class="kx-chip t2">Своя команда аутрича</span><span class="kx-chip s">Telegram + Email</span></span>
+    <span class="kx-h">60+ встреч в месяц с главными инженерами</span>
+    <span class="kx-big"><b>60+</b><small>встреч в месяц</small></span>
+    <span class="kx-more"><em class="o">Смотреть разбор</em><em class="c">Свернуть</em></span>
+  </button>
+  <div class="kx-body">
+    <div class="kx-funnel"><div class="kx-f kx-f0"><b>≈ 2 000</b><span>сообщений в месяц</span></div><i aria-hidden="true">→</i><div class="kx-f kx-f1"><b>60+</b><span>встреч в месяц</span></div><i aria-hidden="true">→</i><div class="kx-f kx-f2"><b>свой канал</b><span>внутри компании</span></div></div>
+    <div class="kx-2">
+      <div class="kx-insight"><h5>Главная находка</h5><p>Техническим ЛПР пишут на техническом языке: про конкретный объект и узел, а не про «комплексные решения».</p></div>
+      <div class="kx-fit"><h5>Этот кейс про вас, если</h5><p>Ваши ЛПР — технические специалисты, и с ними нужно говорить на их языке.</p><div class="kx-kpis"><div><b>60+</b><span>встреч в месяц</span></div></div></div>
+    </div>
+    <div class="kx-ctx">
+      <div><h5>Клиент</h5><p>Гектар Инжиниринг — инжиниринговая компания.</p></div>
+      <div><h5>Какая была проблема</h5><p>Нужен был собственный канал встреч с техническими ЛПР: главные инженеры не отвечают на общие предложения «комплексных решений».</p></div>
+      <div><h5>Кому писали</h5><p>Главные инженеры и проектировщики компаний с действующими объектами.</p></div>
+    </div>
+    <div class="kx-steps"><h5>Как добились</h5><ol><li><b>Отбор компаний с объектами</b><span>Действующие стройки и реконструкции.</span></li><li><b>Поиск главных инженеров</b><span>Личные контакты, а не приёмная.</span></li><li><b>Цепочки на техническом языке</b><span>Конкретный объект и узел.</span></li><li><b>Внедрение в команду</b><span>Telegram и Email-аутрич работают внутри компании.</span></li></ol></div>
+    <div class="kx-msg"><h5>Что писали</h5><div class="kx-chatwrap">
+  <figure class="kx-phone" aria-label="Пример переписки">
+    <div class="kx-ph-top"><span class="kx-ava">Л</span><div><b>ЛПР</b><small>был(а) недавно</small></div></div>
+    <div class="kx-ph-body"><div class="kx-b me"><span class="kx-seg kx-pers" data-n="1">Алексей, добрый день! Видел, что вы ведёте реконструкцию котельной в Твери.<sup>1</sup></span> <span class="kx-seg kx-value" data-n="2">На таких объектах обычно узкое место — проект тепломеханики и согласования. Мы берём проектирование и авторский надзор под ключ.<sup>2</sup></span> <span class="kx-seg kx-ask" data-n="3">Удобно обсудить 15 минут, на какой стадии сейчас проект?<sup>3</sup></span><i>12:04 ✓✓</i></div><div class="kx-b them">Проект уже на стадии П, подрядчик есть.<i>12:31</i></div><div class="kx-b me">Понял. Часто к нам приходят на стадию Р или авторский надзор. Если будет полезно, покажу похожие объекты. Удобно в четверг?<i>12:33 ✓✓</i></div><div class="kx-b them">Давайте в четверг, но коротко.<i>12:40</i></div><div class="kx-b sys">Встреча назначена · передали менеджеру с выжимкой</div></div>
+    <figcaption>Пример по сценарию проекта. Имена изменены.</figcaption>
+  </figure>
+  <div class="kx-why"><h5>Почему первое сообщение сработало</h5><ol><li class="kx-pers"><b>1</b><div><strong>Про него</strong><span>Деталь про компанию или человека, которую не вставишь в рассылку</span></div></li><li class="kx-value"><b>2</b><div><strong>Польза</strong><span>Его проблема в его словах, а не описание нашего продукта</span></div></li><li class="kx-ask"><b>3</b><div><strong>Маленький шаг</strong><span>Короткий созвон и выбор из двух дней вместо «давайте обсудим»</span></div></li></ol></div>
+</div></div>
+    <div class="kx-objs"><h5>Возражения и что отвечали</h5><div class="kx-objg"><div class="kx-obj"><b>«Подрядчик уже есть»</b><span>Предлагаем следующую стадию или резерв.</span></div><div class="kx-obj"><b>«Пришлите портфолио»</b><span>Отправляем 2–3 похожих объекта и предлагаем 15 минут.</span></div></div></div>
+    
+    <div class="kx-cta"><p>Хотите так же в&nbsp;своей нише? Разберём вашу аудиторию и&nbsp;скажем, чего ждать.</p><a class="kx-btn" href="#lead" data-case="Гектар Инжиниринг">Хочу так же <span aria-hidden="true">→</span></a></div>
+  </div>
+</article><article class="kx-case" id="case-paracels" data-task="rx" data-aud="clients" data-q="парацельс медицинский центр, екатеринбург 6% отказников записались к врачу пациенты, которые звонили или оставляли заявку, узнавали стоимость, но не записались. «парацельс» — многопрофильный медицинский центр в екатеринбурге с двумя клиниками: приёмы специалистов, диагностика, мрт и узи, анализы и чек-апы.">
+  <button class="kx-head" type="button" aria-expanded="false">
+    <span class="kx-id"><img class="kx-logo" src="/assets/img/logos/rx-paracels.webp" alt="" width="40" height="40" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'kx-mono',textContent:'П'}))"><span><b>Парацельс</b><small>Медицинский центр, Екатеринбург</small></span></span>
+    <span class="kx-tags"><span class="kx-chip t3">Реактивация базы</span><span class="kx-chip s">Telegram · B2C</span><span class="kx-chip s">Отказники</span></span>
+    <span class="kx-h">6% отказников записались к врачу</span>
+    <span class="kx-big"><b>2</b><small>клиники центра</small></span>
+    <span class="kx-more"><em class="o">Смотреть разбор</em><em class="c">Свернуть</em></span>
+  </button>
+  <div class="kx-body">
+    <div class="kx-funnel"><div class="kx-f kx-f0"><b>6%</b><span>отказников записались</span></div><i aria-hidden="true">→</i><div class="kx-f kx-f1"><b>2</b><span>клиники центра</span></div></div>
+    <div class="kx-2">
+      <div class="kx-insight"><h5>Главная находка</h5><p>Человеку напомнили о его собственном запросе, с которым он обращался, и сразу предложили два адреса и время.</p></div>
+      <div class="kx-fit"><h5>Этот кейс про вас, если</h5><p>Пациенты узнавали цену и не записались, и к ним никто не возвращался.</p></div>
+    </div>
+    <div class="kx-ctx">
+      <div><h5>Клиент</h5><p>«Парацельс» — многопрофильный медицинский центр в Екатеринбурге с двумя клиниками: приёмы специалистов, диагностика, МРТ и УЗИ, анализы и чек-апы.</p></div>
+      <div><h5>Задача</h5><p>Записать отказников к врачу или на обследование, с которым они изначально обращались.</p></div>
+      <div><h5>Какая была база</h5><p>Пациенты, которые звонили или оставляли заявку, узнавали стоимость, но не записались.</p></div>
+    </div>
+    <div class="kx-steps"><h5>Как добились</h5><ol><li><b>Восстановили запрос каждого</b><span>По заявкам и звонкам определили, с чем человек приходил: к какому врачу, на какое обследование, что уточнял про цену.</span></li><li><b>Сгруппировали по направлениям</b><span>Неврология, диагностика и МРТ, анализы и чек-апы, педиатрия, другие специалисты.</span></li><li><b>Подобрали предложение под запрос</b><span>Предлагали ту услугу, с которой человек обращался, но со скидкой: например, первичный приём невролога −30% или пакет анализов.</span></li><li><b>Написали от имени центра</b><span>Сообщение от администратора: с чем пациент обращался, какое предложение действует сейчас и в какой клинике удобнее записаться.</span></li><li><b>Ответили на вопросы и записали</b><span>Цена, «уже сделал в другом месте», «не сейчас»: отвечали по делу и предлагали ближайшие окна.</span></li><li><b>Передали запись</b><span>Администратор получал готовую запись и пометку, с каким запросом придёт пациент.</span></li></ol></div>
+    <div class="kx-msg"><h5>Что писали</h5><div class="kx-chatwrap">
+  <figure class="kx-phone" aria-label="Пример переписки">
+    <div class="kx-ph-top"><span class="kx-ava">К</span><div><b>Клиент</b><small>был(а) недавно</small></div></div>
+    <div class="kx-ph-body"><div class="kx-b me"><p><span class="kx-seg kx-pers" data-n="1">Ольга, здравствуйте! Это медицинский центр «Парацельс».<sup>1</sup></span></p><p><span class="kx-seg kx-hook" data-n="2">Вы обращались к нам по поводу консультации невролога, но так и не записались. Сейчас первичный приём невролога у нас со скидкой 30%.<sup>2</sup></span></p><p><span class="kx-seg kx-ask" data-n="3">Могу записать на удобное время в клинику на Большакова или на Викулова. Подобрать окно на этой неделе?<sup>3</sup></span></p><i>12:04 ✓✓</i></div><div class="kx-b them">Я уже сходила в другую клинику, но лучше не стало<i>12:31</i></div><div class="kx-b me">Понимаю. Можно прийти с результатами прошлых обследований: врач посмотрит их и предложит, что делать дальше. Приём со скидкой 30%<i>12:33 ✓✓</i></div><div class="kx-b them">А в субботу есть?<i>12:40</i></div><div class="kx-b me">Да, в субботу работаем с 8 до 20. Есть 10:00 и 12:30 на Большакова<i>12:41 ✓✓</i></div><div class="kx-b them">10:00 подойдёт<i>12:52</i></div><div class="kx-b sys">Встреча назначена · передали менеджеру с выжимкой</div></div>
+    <figcaption>Типичный диалог по проекту. Имена изменены.</figcaption>
+  </figure>
+  <div class="kx-why"><h5>Почему первое сообщение сработало</h5><ol><li class="kx-pers"><b>1</b><div><strong>Про него</strong><span>Деталь про компанию или человека, которую не вставишь в рассылку</span></div></li><li class="kx-hook"><b>2</b><div><strong>Повод</strong><span>Почему пишем именно сейчас: вакансия, запуск, прошлый запрос</span></div></li><li class="kx-ask"><b>3</b><div><strong>Маленький шаг</strong><span>Короткий созвон и выбор из двух дней вместо «давайте обсудим»</span></div></li></ol></div>
+</div></div>
+    <div class="kx-objs"><h5>Возражения и что отвечали</h5><div class="kx-objg"><div class="kx-obj"><b>«Дорого»</b><span>Предлагаем ту же услугу со скидкой или пакетный чек-ап, который выходит дешевле отдельных услуг.</span></div><div class="kx-obj"><b>«Уже сделал в другом месте»</b><span>Предлагаем прийти с результатами: врач посмотрит их и подскажет следующий шаг.</span></div><div class="kx-obj"><b>«Неудобно ехать»</b><span>Предлагаем ближайшую из двух клиник и удобные окна, включая выходные.</span></div></div></div>
+    <div class="kx-res"><h5>Итог</h5><p>6% отказников записались к врачу. Пациенты пришли за тем, за чем изначально обращались, а не по «акции для всех».</p></div>
+    <div class="kx-cta"><p>Хотите так же в&nbsp;своей нише? Разберём вашу аудиторию и&nbsp;скажем, чего ждать.</p><a class="kx-btn" href="#lead" data-case="Парацельс">Хочу так же <span aria-hidden="true">→</span></a></div>
+  </div>
+</article><article class="kx-case" id="case-upservice" data-task="turnkey" data-aud="owner" data-q="upservice b2b saas 18 встреч через email из 300 компаний в тесте руководители сервисных отделов и собственники b2b-компаний. upservice — b2b saas для сервисных компаний.">
+  <button class="kx-head" type="button" aria-expanded="false">
+    <span class="kx-id"><img class="kx-logo" src="/assets/img/logos/upservice.png" alt="" width="40" height="40" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'kx-mono',textContent:'U'}))"><span><b>Upservice</b><small>B2B SaaS</small></span></span>
+    <span class="kx-tags"><span class="kx-chip t1">Встречи под ключ</span><span class="kx-chip s">Email</span></span>
+    <span class="kx-h">18 встреч через Email из 300 компаний в тесте</span>
+    <span class="kx-big"><b>18</b><small>встреч</small></span>
+    <span class="kx-more"><em class="o">Смотреть разбор</em><em class="c">Свернуть</em></span>
+  </button>
+  <div class="kx-body">
+    <div class="kx-funnel"><div class="kx-f kx-f0"><b>300</b><span>компаний в тесте</span></div><i aria-hidden="true">→</i><div class="kx-f kx-f1"><b>18</b><span>встреч</span></div><i aria-hidden="true">→</i><div class="kx-f kx-f2"><b>6%</b><span>компаний → встреча</span></div></div>
+    <div class="kx-2">
+      <div class="kx-insight"><h5>Главная находка</h5><p>Сначала тест на 300 компаниях, и только потом масштаб: так клиент не сжигает базу на непроверенном письме.</p></div>
+      <div class="kx-fit"><h5>Этот кейс про вас, если</h5><p>Вы не хотите сжечь базу на непроверенном сообщении и готовы начать с теста.</p><div class="kx-kpis"><div><b>18</b><span>встреч</span></div><div><b>300</b><span>компаний в тесте</span></div></div></div>
+    </div>
+    <div class="kx-ctx">
+      <div><h5>Клиент</h5><p>Upservice — B2B SaaS для сервисных компаний.</p></div>
+      <div><h5>Какая была проблема</h5><p>Нужно было проверить аудиторию и цепочки писем на небольшой базе, прежде чем масштабировать.</p></div>
+      <div><h5>Кому писали</h5><p>Руководители сервисных отделов и собственники B2B-компаний.</p></div>
+    </div>
+    <div class="kx-steps"><h5>Как добились</h5><ol><li><b>Тест на 300 компаниях</b><span>Ограниченная база, чтобы проверить сегмент и письма.</span></li><li><b>Оценка по отклику</b><span>Какие сегменты и формулировки отвечают.</span></li><li><b>Масштаб в Email</b><span>Раскатили только то, что сработало.</span></li></ol></div>
+    <div class="kx-msg"><h5>Что писали</h5><div class="kx-chatwrap">
+  <figure class="kx-phone" aria-label="Пример переписки">
+    <div class="kx-ph-top"><span class="kx-ava">Л</span><div><b>ЛПР</b><small>был(а) недавно</small></div></div>
+    <div class="kx-ph-body"><div class="kx-b me"><span class="kx-seg kx-pers" data-n="1">Добрый день, Наталья! Посмотрела ваш сервисный отдел: у вас выездные инженеры в трёх городах.<sup>1</sup></span> <span class="kx-seg kx-value" data-n="2">Когда заявки идут через почту и мессенджеры, часть теряется между диспетчером и инженером. Upservice собирает их в одну систему со статусами и SLA.<sup>2</sup></span> <span class="kx-seg kx-ask" data-n="3">Покажу на ваших процессах за 20 минут?<sup>3</sup></span><i>12:04 ✓✓</i></div><div class="kx-b them">Мы в Excel всё ведём, пока хватает.<i>12:31</i></div><div class="kx-b me">Пока инженеров немного, хватает. У вас их уже в трёх городах, обычно именно тут начинаются потери заявок. Покажу на ваших процессах, вторник или среда?<i>12:33 ✓✓</i></div><div class="kx-b them">Среда, 14:00.<i>12:40</i></div><div class="kx-b sys">Встреча назначена · передали менеджеру с выжимкой</div></div>
+    <figcaption>Пример по сценарию проекта. Имена изменены.</figcaption>
+  </figure>
+  <div class="kx-why"><h5>Почему первое сообщение сработало</h5><ol><li class="kx-pers"><b>1</b><div><strong>Про него</strong><span>Деталь про компанию или человека, которую не вставишь в рассылку</span></div></li><li class="kx-value"><b>2</b><div><strong>Польза</strong><span>Его проблема в его словах, а не описание нашего продукта</span></div></li><li class="kx-ask"><b>3</b><div><strong>Маленький шаг</strong><span>Короткий созвон и выбор из двух дней вместо «давайте обсудим»</span></div></li></ol></div>
+</div></div>
+    <div class="kx-objs"><h5>Возражения и что отвечали</h5><div class="kx-objg"><div class="kx-obj"><b>«Хватает Excel»</b><span>Показываем, где Excel ломается на нескольких городах.</span></div><div class="kx-obj"><b>«Внедрение долгое»</b><span>Показываем запуск за неделю на одном отделе.</span></div></div></div>
+    
+    <div class="kx-cta"><p>Хотите так же в&nbsp;своей нише? Разберём вашу аудиторию и&nbsp;скажем, чего ждать.</p><a class="kx-btn" href="#lead" data-case="Upservice">Хочу так же <span aria-hidden="true">→</span></a></div>
+  </div>
+</article><article class="kx-case" id="case-xway" data-task="team" data-aud="owner" data-q="xway сервис для маркетплейсов 5 сотрудников освоили аутрич с нуля, первая встреча — во время курса продавцы на маркетплейсах. xway — сервис для продавцов на маркетплейсах.">
+  <button class="kx-head" type="button" aria-expanded="false">
+    <span class="kx-id"><img class="kx-logo" src="/assets/img/logos/xway.png" alt="" width="40" height="40" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'kx-mono',textContent:'X'}))"><span><b>XWAY</b><small>Сервис для маркетплейсов</small></span></span>
+    <span class="kx-tags"><span class="kx-chip t2">Своя команда аутрича</span><span class="kx-chip s">Telegram</span></span>
+    <span class="kx-h">5 сотрудников освоили аутрич с нуля, первая встреча — во время курса</span>
+    <span class="kx-big"><b>12</b><small>встреч за 2–2,5 мес.</small></span>
+    <span class="kx-more"><em class="o">Смотреть разбор</em><em class="c">Свернуть</em></span>
+  </button>
+  <div class="kx-body">
+    <div class="kx-funnel"><div class="kx-f kx-f0"><b>≈ 400</b><span>сообщений</span></div><i aria-hidden="true">→</i><div class="kx-f kx-f1"><b>12</b><span>встреч за 2–2,5 мес.</span></div><i aria-hidden="true">→</i><div class="kx-f kx-f2"><b>5</b><span>сотрудников обучены</span></div></div>
+    <div class="kx-2">
+      <div class="kx-insight"><h5>Главная находка</h5><p>Первую встречу команда назначила ещё на курсе: когда учатся на своей аудитории, результат приходит сразу.</p></div>
+      <div class="kx-fit"><h5>Этот кейс про вас, если</h5><p>У вас есть сотрудники без опыта аутрича, и вы хотите, чтобы они быстро вышли на встречи.</p><div class="kx-kpis"><div><b>12</b><span>встреч за 2–2,5 мес.</span></div><div><b>5</b><span>сотрудников</span></div></div></div>
+    </div>
+    <div class="kx-ctx">
+      <div><h5>Клиент</h5><p>XWAY — сервис для продавцов на маркетплейсах.</p></div>
+      <div><h5>Какая была проблема</h5><p>Нужно было передать команде полный процесс самостоятельного аутрича с нуля.</p></div>
+      <div><h5>Кому писали</h5><p>Продавцы на маркетплейсах.</p></div>
+    </div>
+    <div class="kx-steps"><h5>Как добились</h5><ol><li><b>Поиск продавцов</b><span>Как находить магазины на маркетплейсах и их владельцев.</span></li><li><b>Персонализация</b><span>Писать про конкретные карточки и категорию.</span></li><li><b>Диалоги</b><span>Как вести переписку до встречи.</span></li><li><b>Метрики</b><span>Что считать и где искать просадку.</span></li></ol></div>
+    <div class="kx-msg"><h5>Что писали</h5><div class="kx-chatwrap">
+  <figure class="kx-phone" aria-label="Пример переписки">
+    <div class="kx-ph-top"><span class="kx-ava">Л</span><div><b>ЛПР</b><small>был(а) недавно</small></div></div>
+    <div class="kx-ph-body"><div class="kx-b me"><span class="kx-seg kx-pers" data-n="1">Олег, добрый день! Посмотрел ваш магазин на Wildberries: у вас 40+ карточек в категории «Дом».<sup>1</sup></span> <span class="kx-seg kx-value" data-n="2">На таком ассортименте обычно сложно держать цены и рекламу под контролем вручную. XWAY делает это автоматически.<sup>2</sup></span> <span class="kx-seg kx-ask" data-n="3">Покажу на ваших карточках, 20 минут?<sup>3</sup></span><i>12:04 ✓✓</i></div><div class="kx-b them">А чем вы лучше других сервисов аналитики?<i>12:31</i></div><div class="kx-b me">Мы не только показываем цифры, а сами управляем ценами и рекламой. Покажу на ваших карточках — увидите разницу. Завтра или в четверг?<i>12:33 ✓✓</i></div><div class="kx-b them">Давайте в четверг.<i>12:40</i></div><div class="kx-b sys">Встреча назначена · передали менеджеру с выжимкой</div></div>
+    <figcaption>Пример по сценарию проекта. Имена изменены.</figcaption>
+  </figure>
+  <div class="kx-why"><h5>Почему первое сообщение сработало</h5><ol><li class="kx-pers"><b>1</b><div><strong>Про него</strong><span>Деталь про компанию или человека, которую не вставишь в рассылку</span></div></li><li class="kx-value"><b>2</b><div><strong>Польза</strong><span>Его проблема в его словах, а не описание нашего продукта</span></div></li><li class="kx-ask"><b>3</b><div><strong>Маленький шаг</strong><span>Короткий созвон и выбор из двух дней вместо «давайте обсудим»</span></div></li></ol></div>
+</div></div>
+    <div class="kx-objs"><h5>Возражения и что отвечали</h5><div class="kx-objg"><div class="kx-obj"><b>«Уже есть сервис аналитики»</b><span>Показываем автоматизацию, а не только отчёты.</span></div><div class="kx-obj"><b>«Маленький магазин»</b><span>Считаем, с какого оборота это окупается.</span></div></div></div>
+    
+    <div class="kx-cta"><p>Хотите так же в&nbsp;своей нише? Разберём вашу аудиторию и&nbsp;скажем, чего ждать.</p><a class="kx-btn" href="#lead" data-case="XWAY">Хочу так же <span aria-hidden="true">→</span></a></div>
+  </div>
+</article><article class="kx-case" id="case-videomatrix" data-task="turnkey" data-aud="csuite" data-q="videomatrix видео-платформа, it 28 встреч с коммерческими директорами коммерческие директора компаний, для которых видео — часть продукта или продаж. videomatrix — видео-платформа.">
+  <button class="kx-head" type="button" aria-expanded="false">
+    <span class="kx-id"><img class="kx-logo" src="/assets/img/logos/videomatrix.png" alt="" width="40" height="40" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'kx-mono',textContent:'V'}))"><span><b>VideoMatrix</b><small>Видео-платформа, IT</small></span></span>
+    <span class="kx-tags"><span class="kx-chip t1">Встречи под ключ</span><span class="kx-chip s">Telegram</span></span>
+    <span class="kx-h">28 встреч с коммерческими директорами</span>
+    <span class="kx-big"><b>28</b><small>встреч</small></span>
+    <span class="kx-more"><em class="o">Смотреть разбор</em><em class="c">Свернуть</em></span>
+  </button>
+  <div class="kx-body">
+    <div class="kx-funnel"><div class="kx-f kx-f0"><b>≈ 930</b><span>сообщений</span></div><i aria-hidden="true">→</i><div class="kx-f kx-f1"><b>28</b><span>встреч</span></div><i aria-hidden="true">→</i><div class="kx-f kx-f2"><b>коммерческие директора</b><span>кому писали</span></div></div>
+    <div class="kx-2">
+      <div class="kx-insight"><h5>Главная находка</h5><p>Коммерческому директору писали про деньги: что даёт своя видео-платформа по сравнению с публичными площадками.</p></div>
+      <div class="kx-fit"><h5>Этот кейс про вас, если</h5><p>Вы продаёте технологию, а решение принимает коммерческий директор.</p><div class="kx-kpis"><div><b>28</b><span>встреч</span></div></div></div>
+    </div>
+    <div class="kx-ctx">
+      <div><h5>Клиент</h5><p>VideoMatrix — видео-платформа.</p></div>
+      <div><h5>Какая была проблема</h5><p>Нужны были встречи с коммерческими директорами. Технические аргументы им неинтересны.</p></div>
+      <div><h5>Кому писали</h5><p>Коммерческие директора компаний, для которых видео — часть продукта или продаж.</p></div>
+    </div>
+    <div class="kx-steps"><h5>Как добились</h5><ol><li><b>Отбор компаний с видео</b><span>Обучение дилеров, вебинары, видеоконтент в продажах.</span></li><li><b>Аргумент в деньгах</b><span>Что даёт своя платформа по сравнению с публичной.</span></li><li><b>Диалог до встречи</b><span>Вели переписку до согласованного времени.</span></li></ol></div>
+    <div class="kx-msg"><h5>Что писали</h5><div class="kx-chatwrap">
+  <figure class="kx-phone" aria-label="Пример переписки">
+    <div class="kx-ph-top"><span class="kx-ava">Л</span><div><b>ЛПР</b><small>был(а) недавно</small></div></div>
+    <div class="kx-ph-body"><div class="kx-b me"><span class="kx-seg kx-pers" data-n="1">Денис, добрый день! У вас обучающие видео для дилеров лежат на YouTube.<sup>1</sup></span> <span class="kx-seg kx-value" data-n="2">Своя платформа даёт то, чего нет на публичной: закрытый доступ, статистику по каждому дилеру и никакой чужой рекламы рядом.<sup>2</sup></span> <span class="kx-seg kx-ask" data-n="3">Покажу, как это устроено у похожих компаний, 20 минут?<sup>3</sup></span><i>12:04 ✓✓</i></div><div class="kx-b them">YouTube бесплатный, зачем платить?<i>12:31</i></div><div class="kx-b me">Бесплатный, но рядом с вашим видео показывают конкурентов, а статистики по дилерам нет. Покажу, что видят у себя похожие компании. Среда или четверг?<i>12:33 ✓✓</i></div><div class="kx-b them">В среду.<i>12:40</i></div><div class="kx-b sys">Встреча назначена · передали менеджеру с выжимкой</div></div>
+    <figcaption>Пример по сценарию проекта. Имена изменены.</figcaption>
+  </figure>
+  <div class="kx-why"><h5>Почему первое сообщение сработало</h5><ol><li class="kx-pers"><b>1</b><div><strong>Про него</strong><span>Деталь про компанию или человека, которую не вставишь в рассылку</span></div></li><li class="kx-value"><b>2</b><div><strong>Польза</strong><span>Его проблема в его словах, а не описание нашего продукта</span></div></li><li class="kx-ask"><b>3</b><div><strong>Маленький шаг</strong><span>Короткий созвон и выбор из двух дней вместо «давайте обсудим»</span></div></li></ol></div>
+</div></div>
+    <div class="kx-objs"><h5>Возражения и что отвечали</h5><div class="kx-objg"><div class="kx-obj"><b>«YouTube бесплатный»</b><span>Говорим про конкурентов рядом с видео и отсутствие статистики.</span></div><div class="kx-obj"><b>«Сложно переезжать»</b><span>Показываем перенос библиотеки под ключ.</span></div></div></div>
+    
+    <div class="kx-cta"><p>Хотите так же в&nbsp;своей нише? Разберём вашу аудиторию и&nbsp;скажем, чего ждать.</p><a class="kx-btn" href="#lead" data-case="VideoMatrix">Хочу так же <span aria-hidden="true">→</span></a></div>
+  </div>
+</article><article class="kx-case" id="case-leadbit" data-task="turnkey" data-aud="owner" data-q="leadbit рекламный бизнес 32 встречи с рекламодателями и партнёрами собственники компаний-рекламодателей и партнёров. leadbit — компания из рекламного бизнеса.">
+  <button class="kx-head" type="button" aria-expanded="false">
+    <span class="kx-id"><img class="kx-logo" src="/assets/img/logos/leadbit.png" alt="" width="40" height="40" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'kx-mono',textContent:'L'}))"><span><b>Leadbit</b><small>Рекламный бизнес</small></span></span>
+    <span class="kx-tags"><span class="kx-chip t1">Встречи под ключ</span><span class="kx-chip s">Telegram</span></span>
+    <span class="kx-h">32 встречи с рекламодателями и партнёрами</span>
+    <span class="kx-big"><b>32</b><small>встречи</small></span>
+    <span class="kx-more"><em class="o">Смотреть разбор</em><em class="c">Свернуть</em></span>
+  </button>
+  <div class="kx-body">
+    <div class="kx-funnel"><div class="kx-f kx-f0"><b>≈ 1 070</b><span>сообщений</span></div><i aria-hidden="true">→</i><div class="kx-f kx-f1"><b>32</b><span>встречи</span></div><i aria-hidden="true">→</i><div class="kx-f kx-f2"><b>рекламодатели и партнёры</b><span>кому писали</span></div></div>
+    <div class="kx-2">
+      <div class="kx-insight"><h5>Главная находка</h5><p>Писали тем, у кого прямо сейчас идут рекламные кампании, и предлагали разобрать их на созвоне.</p></div>
+      <div class="kx-fit"><h5>Этот кейс про вас, если</h5><p>Ваш клиент уже тратит деньги на рекламу, и вы можете показать, как тратить эффективнее.</p><div class="kx-kpis"><div><b>32</b><span>встречи</span></div></div></div>
+    </div>
+    <div class="kx-ctx">
+      <div><h5>Клиент</h5><p>Leadbit — компания из рекламного бизнеса.</p></div>
+      <div><h5>Какая была проблема</h5><p>Нужны были встречи с рекламодателями и партнёрами.</p></div>
+      <div><h5>Кому писали</h5><p>Собственники компаний-рекламодателей и партнёров.</p></div>
+    </div>
+    <div class="kx-steps"><h5>Как добились</h5><ol><li><b>Отбор по активным кампаниям</b><span>Видно, кто сейчас тратит на рекламу.</span></li><li><b>Писали про бюджет</b><span>Эффективность расходов, а не «новый источник трафика».</span></li><li><b>Созвон-разбор</b><span>Разбор текущих кампаний клиента.</span></li></ol></div>
+    <div class="kx-msg"><h5>Что писали</h5><div class="kx-chatwrap">
+  <figure class="kx-phone" aria-label="Пример переписки">
+    <div class="kx-ph-top"><span class="kx-ava">Л</span><div><b>ЛПР</b><small>был(а) недавно</small></div></div>
+    <div class="kx-ph-body"><div class="kx-b me"><span class="kx-seg kx-pers" data-n="1">Виктор, добрый день! Вижу ваши кампании в нескольких сетках сразу.<sup>1</sup></span> <span class="kx-seg kx-value" data-n="2">Обычно при таком размахе часть бюджета уходит на источники, которые не доходят до оплаты. Мы работаем за результат, а не за показы.<sup>2</sup></span> <span class="kx-seg kx-ask" data-n="3">Разберём ваши текущие кампании на созвоне?<sup>3</sup></span><i>12:04 ✓✓</i></div><div class="kx-b them">У нас уже есть партнёрки.<i>12:31</i></div><div class="kx-b me">Мы и не предлагаем их менять: можно сравнить на одном офере. Покажу цифры по вашей вертикали. Удобно во вторник?<i>12:33 ✓✓</i></div><div class="kx-b them">Во вторник в 13.<i>12:40</i></div><div class="kx-b sys">Встреча назначена · передали менеджеру с выжимкой</div></div>
+    <figcaption>Пример по сценарию проекта. Имена изменены.</figcaption>
+  </figure>
+  <div class="kx-why"><h5>Почему первое сообщение сработало</h5><ol><li class="kx-pers"><b>1</b><div><strong>Про него</strong><span>Деталь про компанию или человека, которую не вставишь в рассылку</span></div></li><li class="kx-value"><b>2</b><div><strong>Польза</strong><span>Его проблема в его словах, а не описание нашего продукта</span></div></li><li class="kx-ask"><b>3</b><div><strong>Маленький шаг</strong><span>Короткий созвон и выбор из двух дней вместо «давайте обсудим»</span></div></li></ol></div>
+</div></div>
+    <div class="kx-objs"><h5>Возражения и что отвечали</h5><div class="kx-objg"><div class="kx-obj"><b>«Уже есть партнёрки»</b><span>Предлагаем сравнить на одном офере.</span></div><div class="kx-obj"><b>«Был плохой трафик»</b><span>Показываем модель оплаты за результат.</span></div></div></div>
+    
+    <div class="kx-cta"><p>Хотите так же в&nbsp;своей нише? Разберём вашу аудиторию и&nbsp;скажем, чего ждать.</p><a class="kx-btn" href="#lead" data-case="Leadbit">Хочу так же <span aria-hidden="true">→</span></a></div>
+  </div>
+</article><article class="kx-case" id="case-17kr" data-task="turnkey" data-aud="owner" data-q="17 красок корпоративный wellness 35 встреч с собственниками собственники растущих компаний. 17 красок — корпоративные wellness-программы.">
+  <button class="kx-head" type="button" aria-expanded="false">
+    <span class="kx-id"><span class="kx-mono">17</span><span><b>17 Красок</b><small>Корпоративный wellness</small></span></span>
+    <span class="kx-tags"><span class="kx-chip t1">Встречи под ключ</span><span class="kx-chip s">Telegram</span></span>
+    <span class="kx-h">35 встреч с собственниками</span>
+    <span class="kx-big"><b>35</b><small>встреч</small></span>
+    <span class="kx-more"><em class="o">Смотреть разбор</em><em class="c">Свернуть</em></span>
+  </button>
+  <div class="kx-body">
+    <div class="kx-funnel"><div class="kx-f kx-f0"><b>≈ 1 170</b><span>сообщений</span></div><i aria-hidden="true">→</i><div class="kx-f kx-f1"><b>35</b><span>встреч</span></div><i aria-hidden="true">→</i><div class="kx-f kx-f2"><b>собственники</b><span>кому писали</span></div></div>
+    <div class="kx-2">
+      <div class="kx-insight"><h5>Главная находка</h5><p>Выгорание и текучку подавали собственнику как потери в деньгах, а не как «заботу о сотрудниках».</p></div>
+      <div class="kx-fit"><h5>Этот кейс про вас, если</h5><p>Ваш продукт про людей, но покупать его будет собственник, которому важны деньги.</p><div class="kx-kpis"><div><b>35</b><span>встреч</span></div></div></div>
+    </div>
+    <div class="kx-ctx">
+      <div><h5>Клиент</h5><p>17 Красок — корпоративные wellness-программы.</p></div>
+      <div><h5>Какая была проблема</h5><p>Нужны были встречи с компаниями, которые заботятся о благополучии сотрудников. «Забота о сотрудниках» для собственника звучит как расходы.</p></div>
+      <div><h5>Кому писали</h5><p>Собственники растущих компаний.</p></div>
+    </div>
+    <div class="kx-steps"><h5>Как добились</h5><ol><li><b>Отбор растущих компаний</b><span>Те, кто много нанимает.</span></li><li><b>Перевели в деньги</b><span>Выгорание и текучка как потери на подборе.</span></li><li><b>Встреча под команду</b><span>Программа под размер и задачи компании.</span></li></ol></div>
+    <div class="kx-msg"><h5>Что писали</h5><div class="kx-chatwrap">
+  <figure class="kx-phone" aria-label="Пример переписки">
+    <div class="kx-ph-top"><span class="kx-ava">Л</span><div><b>ЛПР</b><small>был(а) недавно</small></div></div>
+    <div class="kx-ph-body"><div class="kx-b me"><span class="kx-seg kx-hook" data-n="1">Светлана, добрый день! У вас за год открыто больше 30 вакансий.<sup>1</sup></span> <span class="kx-seg kx-value" data-n="2">При таком найме текучка в первые полгода обычно съедает заметную часть бюджета на подбор. Wellness-программы снижают её.<sup>2</sup></span> <span class="kx-seg kx-ask" data-n="3">Обсудим программу под вашу команду за 20 минут?<sup>3</sup></span><i>12:04 ✓✓</i></div><div class="kx-b them">А сколько это стоит на человека?<i>12:31</i></div><div class="kx-b me">Зависит от формата, на встрече покажу 2–3 варианта и сравним со стоимостью замены одного сотрудника. Четверг или пятница?<i>12:33 ✓✓</i></div><div class="kx-b them">Пятница, 12:00.<i>12:40</i></div><div class="kx-b sys">Встреча назначена · передали менеджеру с выжимкой</div></div>
+    <figcaption>Пример по сценарию проекта. Имена изменены.</figcaption>
+  </figure>
+  <div class="kx-why"><h5>Почему первое сообщение сработало</h5><ol><li class="kx-hook"><b>1</b><div><strong>Повод</strong><span>Почему пишем именно сейчас: вакансия, запуск, прошлый запрос</span></div></li><li class="kx-value"><b>2</b><div><strong>Польза</strong><span>Его проблема в его словах, а не описание нашего продукта</span></div></li><li class="kx-ask"><b>3</b><div><strong>Маленький шаг</strong><span>Короткий созвон и выбор из двух дней вместо «давайте обсудим»</span></div></li></ol></div>
+</div></div>
+    <div class="kx-objs"><h5>Возражения и что отвечали</h5><div class="kx-objg"><div class="kx-obj"><b>«Сколько стоит?»</b><span>Сравниваем со стоимостью замены сотрудника.</span></div><div class="kx-obj"><b>«Сейчас не до этого»</b><span>Предлагаем вернуться после сезона найма.</span></div></div></div>
+    
+    <div class="kx-cta"><p>Хотите так же в&nbsp;своей нише? Разберём вашу аудиторию и&nbsp;скажем, чего ждать.</p><a class="kx-btn" href="#lead" data-case="17 Красок">Хочу так же <span aria-hidden="true">→</span></a></div>
+  </div>
+</article><article class="kx-case" id="case-finboo" data-task="turnkey" data-aud="csuite" data-q="finboo fintech 20 встреч с финансовыми директорами финансовые директора компаний с распределёнными командами и зарубежными подрядчиками. finboo — сервис международных выплат.">
+  <button class="kx-head" type="button" aria-expanded="false">
+    <span class="kx-id"><img class="kx-logo" src="/assets/img/logos/finboo.png" alt="" width="40" height="40" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'kx-mono',textContent:'F'}))"><span><b>Finboo</b><small>FinTech</small></span></span>
+    <span class="kx-tags"><span class="kx-chip t1">Встречи под ключ</span><span class="kx-chip s">Telegram</span></span>
+    <span class="kx-h">20 встреч с финансовыми директорами</span>
+    <span class="kx-big"><b>20</b><small>встреч</small></span>
+    <span class="kx-more"><em class="o">Смотреть разбор</em><em class="c">Свернуть</em></span>
+  </button>
+  <div class="kx-body">
+    <div class="kx-funnel"><div class="kx-f kx-f0"><b>≈ 670</b><span>сообщений</span></div><i aria-hidden="true">→</i><div class="kx-f kx-f1"><b>20</b><span>встреч</span></div><i aria-hidden="true">→</i><div class="kx-f kx-f2"><b>финдиректора</b><span>кому писали</span></div></div>
+    <div class="kx-2">
+      <div class="kx-insight"><h5>Главная находка</h5><p>Повод — вакансии и подрядчики за рубежом. Финдиректору писали про сроки, комиссии и закрывающие документы.</p></div>
+      <div class="kx-fit"><h5>Этот кейс про вас, если</h5><p>Ваш ЛПР — финансовый директор, и разговаривать с ним нужно сроками, комиссиями и документами.</p><div class="kx-kpis"><div><b>20</b><span>встреч</span></div></div></div>
+    </div>
+    <div class="kx-ctx">
+      <div><h5>Клиент</h5><p>Finboo — сервис международных выплат.</p></div>
+      <div><h5>Какая была проблема</h5><p>Нужны были встречи с компаниями, которые платят сотрудникам и подрядчикам за рубежом.</p></div>
+      <div><h5>Кому писали</h5><p>Финансовые директора компаний с распределёнными командами и зарубежными подрядчиками.</p></div>
+    </div>
+    <div class="kx-steps"><h5>Как добились</h5><ol><li><b>Триггер — найм за рубежом</b><span>Вакансии и подрядчики в других странах.</span></li><li><b>Три боли финдиректора</b><span>Сроки, комиссии, закрывающие документы.</span></li><li><b>Расчёт на объёме</b><span>Встреча — посчитать экономию на их выплатах.</span></li></ol></div>
+    <div class="kx-msg"><h5>Что писали</h5><div class="kx-chatwrap">
+  <figure class="kx-phone" aria-label="Пример переписки">
+    <div class="kx-ph-top"><span class="kx-ava">Л</span><div><b>ЛПР</b><small>был(а) недавно</small></div></div>
+    <div class="kx-ph-body"><div class="kx-b me"><span class="kx-seg kx-hook" data-n="1">Ольга, добрый день! Вижу, вы нанимаете разработчиков в Сербии и Казахстане.<sup>1</sup></span> <span class="kx-seg kx-value" data-n="2">Выплаты за рубеж обычно упираются в сроки, комиссии и закрывающие документы. Finboo решает все три.<sup>2</sup></span> <span class="kx-seg kx-ask" data-n="3">Посчитаю на вашем объёме, 15 минут?<sup>3</sup></span><i>12:04 ✓✓</i></div><div class="kx-b them">Сейчас платим через банк в Казахстане, работает.<i>12:31</i></div><div class="kx-b me">Работает, но обычно с заметной комиссией и ручными документами. Посчитаю на вашем объёме, сравним. Вторник или среда?<i>12:33 ✓✓</i></div><div class="kx-b them">Давайте в среду.<i>12:40</i></div><div class="kx-b sys">Встреча назначена · передали менеджеру с выжимкой</div></div>
+    <figcaption>Пример по сценарию проекта. Имена изменены.</figcaption>
+  </figure>
+  <div class="kx-why"><h5>Почему первое сообщение сработало</h5><ol><li class="kx-hook"><b>1</b><div><strong>Повод</strong><span>Почему пишем именно сейчас: вакансия, запуск, прошлый запрос</span></div></li><li class="kx-value"><b>2</b><div><strong>Польза</strong><span>Его проблема в его словах, а не описание нашего продукта</span></div></li><li class="kx-ask"><b>3</b><div><strong>Маленький шаг</strong><span>Короткий созвон и выбор из двух дней вместо «давайте обсудим»</span></div></li></ol></div>
+</div></div>
+    <div class="kx-objs"><h5>Возражения и что отвечали</h5><div class="kx-objg"><div class="kx-obj"><b>«Через банк работает»</b><span>Сравниваем комиссию и время на документы.</span></div><div class="kx-obj"><b>«Безопасно ли?»</b><span>Показываем договор и закрывающие документы.</span></div></div></div>
+    
+    <div class="kx-cta"><p>Хотите так же в&nbsp;своей нише? Разберём вашу аудиторию и&nbsp;скажем, чего ждать.</p><a class="kx-btn" href="#lead" data-case="Finboo">Хочу так же <span aria-hidden="true">→</span></a></div>
+  </div>
+</article><article class="kx-case" id="case-proslushkin" data-task="turnkey" data-aud="owner" data-q="прослушкин контроль качества продаж встречи с собственниками по 10 000 ₽ собственники компаний с отделом продаж. прослушкин — сервис контроля качества продаж: аудит звонков, переписок и сделок в crm.">
+  <button class="kx-head" type="button" aria-expanded="false">
+    <span class="kx-id"><img class="kx-logo" src="/assets/img/logos/proslushkin.png" alt="" width="40" height="40" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'kx-mono',textContent:'П'}))"><span><b>Прослушкин</b><small>Контроль качества продаж</small></span></span>
+    <span class="kx-tags"><span class="kx-chip t1">Встречи под ключ</span><span class="kx-chip s">Telegram</span></span>
+    <span class="kx-h">Встречи с собственниками по 10 000 ₽</span>
+    <span class="kx-big"><b>собственники</b><small>кому писали</small></span>
+    <span class="kx-more"><em class="o">Смотреть разбор</em><em class="c">Свернуть</em></span>
+  </button>
+  <div class="kx-body">
+    <div class="kx-funnel"><div class="kx-f kx-f0"><b>10 000 ₽</b><span>цена встречи</span></div><i aria-hidden="true">→</i><div class="kx-f kx-f1"><b>собственники</b><span>кому писали</span></div><i aria-hidden="true">→</i><div class="kx-f kx-f2"><b>показ аудита</b><span>формат встречи</span></div></div>
+    <div class="kx-2">
+      <div class="kx-insight"><h5>Главная находка</h5><p>Писали тем, кто нанимает менеджеров по продажам: растущий отдел сложнее контролировать, и собственник это чувствует.</p></div>
+      <div class="kx-fit"><h5>Этот кейс про вас, если</h5><p>Вы продаёте собственнику то, что помогает контролировать отдел продаж.</p><div class="kx-kpis"><div><b>10 000 ₽</b><span>цена встречи</span></div></div></div>
+    </div>
+    <div class="kx-ctx">
+      <div><h5>Клиент</h5><p>Прослушкин — сервис контроля качества продаж: аудит звонков, переписок и сделок в CRM.</p></div>
+      <div><h5>Какая была проблема</h5><p>Нужны были встречи с компаниями, у которых есть отдел продаж и задача его контролировать. Сама по себе фраза «аудит звонков» собственника не цепляет.</p></div>
+      <div><h5>Кому писали</h5><p>Собственники компаний с отделом продаж.</p></div>
+    </div>
+    <div class="kx-steps"><h5>Как добились</h5><ol><li><b>Триггер — найм продавцов</b><span>Растущий отдел сложнее контролировать, собственник это чувствует.</span></li><li><b>Собственник, а не РОП</b><span>Потери видит тот, кто платит за отдел.</span></li><li><b>Писали про невидимые потери</b><span>Звонки и сделки в CRM, которые никто не проверяет.</span></li><li><b>Встреча как показ</b><span>Аудит на примере его отдела, а не презентация сервиса.</span></li></ol></div>
+    <div class="kx-msg"><h5>Что писали</h5><div class="kx-chatwrap">
+  <figure class="kx-phone" aria-label="Пример переписки">
+    <div class="kx-ph-top"><span class="kx-ava">Л</span><div><b>ЛПР</b><small>был(а) недавно</small></div></div>
+    <div class="kx-ph-body"><div class="kx-b me"><span class="kx-seg kx-hook" data-n="1">Павел, добрый день! У вас открыто сразу три вакансии менеджеров по продажам.<sup>1</sup></span> <span class="kx-seg kx-value" data-n="2">Когда отдел растёт, собственник обычно перестаёт видеть, что происходит в звонках и в CRM. Мы делаем аудит и показываем, где теряются сделки.<sup>2</sup></span> <span class="kx-seg kx-ask" data-n="3">Могу показать на примере 10 звонков вашего отдела, 20 минут?<sup>3</sup></span><i>12:04 ✓✓</i></div><div class="kx-b them">У меня РОП всё слушает.<i>12:31</i></div><div class="kx-b me">Отлично, тогда будет с чем сравнить: покажу аудит 10 звонков и посмотрим, совпадёт ли с тем, что видит РОП. Вторник или четверг?<i>12:33 ✓✓</i></div><div class="kx-b them">Давайте во вторник.<i>12:40</i></div><div class="kx-b sys">Встреча назначена · передали менеджеру с выжимкой</div></div>
+    <figcaption>Пример по сценарию проекта. Имена изменены.</figcaption>
+  </figure>
+  <div class="kx-why"><h5>Почему первое сообщение сработало</h5><ol><li class="kx-hook"><b>1</b><div><strong>Повод</strong><span>Почему пишем именно сейчас: вакансия, запуск, прошлый запрос</span></div></li><li class="kx-value"><b>2</b><div><strong>Польза</strong><span>Его проблема в его словах, а не описание нашего продукта</span></div></li><li class="kx-ask"><b>3</b><div><strong>Маленький шаг</strong><span>Короткий созвон и выбор из двух дней вместо «давайте обсудим»</span></div></li></ol></div>
+</div></div>
+    <div class="kx-objs"><h5>Возражения и что отвечали</h5><div class="kx-objg"><div class="kx-obj"><b>«РОП всё слушает»</b><span>Предлагаем сравнить его оценку с аудитом.</span></div><div class="kx-obj"><b>«Не хочу передавать записи»</b><span>Подписываем NDA, начинаем с 10 звонков.</span></div></div></div>
+    
+    <div class="kx-cta"><p>Хотите так же в&nbsp;своей нише? Разберём вашу аудиторию и&nbsp;скажем, чего ждать.</p><a class="kx-btn" href="#lead" data-case="Прослушкин">Хочу так же <span aria-hidden="true">→</span></a></div>
+  </div>
+</article><article class="kx-case" id="case-sport" data-task="turnkey" data-aud="hrd" data-q="спорт вместе корпоративный спорт встречи с hrd по 8 000 ₽ hrd и директора по персоналу компаний с большим штатом. спорт вместе — платформа для турниров и корпоративного спорта.">
+  <button class="kx-head" type="button" aria-expanded="false">
+    <span class="kx-id"><span class="kx-mono">С</span><span><b>Спорт вместе</b><small>Корпоративный спорт</small></span></span>
+    <span class="kx-tags"><span class="kx-chip t1">Встречи под ключ</span><span class="kx-chip s">Telegram</span></span>
+    <span class="kx-h">Встречи с HRD по 8 000 ₽</span>
+    <span class="kx-big"><b>HRD</b><small>кому писали</small></span>
+    <span class="kx-more"><em class="o">Смотреть разбор</em><em class="c">Свернуть</em></span>
+  </button>
+  <div class="kx-body">
+    <div class="kx-funnel"><div class="kx-f kx-f0"><b>8 000 ₽</b><span>цена встречи</span></div><i aria-hidden="true">→</i><div class="kx-f kx-f1"><b>HRD</b><span>кому писали</span></div><i aria-hidden="true">→</i><div class="kx-f kx-f2"><b>разбор формата</b><span>тема встречи</span></div></div>
+    <div class="kx-2">
+      <div class="kx-insight"><h5>Главная находка</h5><p>HRD откликались на тему вовлечённости и удержания, а не на «турниры».</p></div>
+      <div class="kx-fit"><h5>Этот кейс про вас, если</h5><p>Ваш продукт покупает HR, а аргумент — вовлечённость и удержание сотрудников.</p><div class="kx-kpis"><div><b>8 000 ₽</b><span>цена встречи</span></div></div></div>
+    </div>
+    <div class="kx-ctx">
+      <div><h5>Клиент</h5><p>Спорт вместе — платформа для турниров и корпоративного спорта.</p></div>
+      <div><h5>Какая была проблема</h5><p>Нужны были встречи с HRD компаний, которые готовы организовывать спорт для сотрудников. «Корпоративные турниры» звучат как развлечение, а не как задача HR.</p></div>
+      <div><h5>Кому писали</h5><p>HRD и директора по персоналу компаний с большим штатом.</p></div>
+    </div>
+    <div class="kx-steps"><h5>Как добились</h5><ol><li><b>Отбор по HR-повестке</b><span>Компании с большим штатом, которые публично говорят о вовлечённости.</span></li><li><b>Писали про задачу HR</b><span>Вовлечённость и удержание, а турниры — способ это решить.</span></li><li><b>Встреча под их команду</b><span>Разбор формата: сколько людей, какие офисы, какие виды спорта.</span></li></ol></div>
+    <div class="kx-msg"><h5>Что писали</h5><div class="kx-chatwrap">
+  <figure class="kx-phone" aria-label="Пример переписки">
+    <div class="kx-ph-top"><span class="kx-ava">Л</span><div><b>ЛПР</b><small>был(а) недавно</small></div></div>
+    <div class="kx-ph-body"><div class="kx-b me"><span class="kx-seg kx-pers" data-n="1">Мария, добрый день! Видела вашу публикацию про результаты опроса вовлечённости.<sup>1</sup></span> <span class="kx-seg kx-value" data-n="2">Корпоративные турниры дают то, что сложно получить тимбилдингом раз в год: регулярное общение между отделами. Мы берём на себя всю организацию.<sup>2</sup></span> <span class="kx-seg kx-ask" data-n="3">Разберём формат под вашу команду за 20 минут?<sup>3</sup></span><i>12:04 ✓✓</i></div><div class="kx-b them">У нас уже был тимбилдинг в этом году.<i>12:31</i></div><div class="kx-b me">Турниры как раз не разовая история, а регулярная: отделы играют весь сезон. Покажу, как это выглядит у похожих компаний. Среда или пятница?<i>12:33 ✓✓</i></div><div class="kx-b them">В среду в 11.<i>12:40</i></div><div class="kx-b sys">Встреча назначена · передали менеджеру с выжимкой</div></div>
+    <figcaption>Пример по сценарию проекта. Имена изменены.</figcaption>
+  </figure>
+  <div class="kx-why"><h5>Почему первое сообщение сработало</h5><ol><li class="kx-pers"><b>1</b><div><strong>Про него</strong><span>Деталь про компанию или человека, которую не вставишь в рассылку</span></div></li><li class="kx-value"><b>2</b><div><strong>Польза</strong><span>Его проблема в его словах, а не описание нашего продукта</span></div></li><li class="kx-ask"><b>3</b><div><strong>Маленький шаг</strong><span>Короткий созвон и выбор из двух дней вместо «давайте обсудим»</span></div></li></ol></div>
+</div></div>
+    <div class="kx-objs"><h5>Возражения и что отвечали</h5><div class="kx-objg"><div class="kx-obj"><b>«Уже был тимбилдинг»</b><span>Объясняем разницу между разовым событием и сезоном.</span></div><div class="kx-obj"><b>«Сотрудники не спортивные»</b><span>Есть форматы без подготовки: настольный теннис, киберспорт, квизы.</span></div></div></div>
+    
+    <div class="kx-cta"><p>Хотите так же в&nbsp;своей нише? Разберём вашу аудиторию и&nbsp;скажем, чего ждать.</p><a class="kx-btn" href="#lead" data-case="Спорт вместе">Хочу так же <span aria-hidden="true">→</span></a></div>
+  </div>
+</article><article class="kx-case" id="case-ritm" data-task="turnkey" data-aud="owner" data-q="работа в ритме аутсорсинг персонала встречи с собственниками складов и производств по 7 200 ₽ собственники складов, производств, ритейла и строительных компаний. работа в ритме — аутсорсинг линейного персонала для складов, производств, ритейла и строек.">
+  <button class="kx-head" type="button" aria-expanded="false">
+    <span class="kx-id"><span class="kx-mono">Р</span><span><b>Работа в ритме</b><small>Аутсорсинг персонала</small></span></span>
+    <span class="kx-tags"><span class="kx-chip t1">Встречи под ключ</span><span class="kx-chip s">Telegram</span></span>
+    <span class="kx-h">Встречи с собственниками складов и производств по 7 200 ₽</span>
+    <span class="kx-big"><b>собственники</b><small>кому писали</small></span>
+    <span class="kx-more"><em class="o">Смотреть разбор</em><em class="c">Свернуть</em></span>
+  </button>
+  <div class="kx-body">
+    <div class="kx-funnel"><div class="kx-f kx-f0"><b>7 200 ₽</b><span>цена встречи</span></div><i aria-hidden="true">→</i><div class="kx-f kx-f1"><b>собственники</b><span>кому писали</span></div><i aria-hidden="true">→</i><div class="kx-f kx-f2"><b>расчёт на объёме</b><span>тема встречи</span></div></div>
+    <div class="kx-2">
+      <div class="kx-insight"><h5>Главная находка</h5><p>Повод — открытые вакансии линейного персонала. Писали про закрытие смен без найма в штат и предлагали посчитать на объёме компании.</p></div>
+      <div class="kx-fit"><h5>Этот кейс про вас, если</h5><p>Ваш повод для разговора виден снаружи: вакансии, стройки, новые площадки.</p><div class="kx-kpis"><div><b>7 200 ₽</b><span>цена встречи</span></div></div></div>
+    </div>
+    <div class="kx-ctx">
+      <div><h5>Клиент</h5><p>Работа в ритме — аутсорсинг линейного персонала для складов, производств, ритейла и строек.</p></div>
+      <div><h5>Какая была проблема</h5><p>Нужны были встречи с компаниями, которым прямо сейчас не хватает линейного персонала.</p></div>
+      <div><h5>Кому писали</h5><p>Собственники складов, производств, ритейла и строительных компаний.</p></div>
+    </div>
+    <div class="kx-steps"><h5>Как добились</h5><ol><li><b>Триггер — вакансии линейного персонала</b><span>Видно, кому люди нужны прямо сейчас.</span></li><li><b>Писали про смены, а не про аутсорсинг</b><span>Закрыть смены без найма в штат.</span></li><li><b>Встреча — расчёт</b><span>Стоимость на объёме компании.</span></li></ol></div>
+    <div class="kx-msg"><h5>Что писали</h5><div class="kx-chatwrap">
+  <figure class="kx-phone" aria-label="Пример переписки">
+    <div class="kx-ph-top"><span class="kx-ava">Л</span><div><b>ЛПР</b><small>был(а) недавно</small></div></div>
+    <div class="kx-ph-body"><div class="kx-b me"><span class="kx-seg kx-hook" data-n="1">Игорь, добрый день! У вас на складе в Подольске открыто 12 вакансий комплектовщиков.<sup>1</sup></span> <span class="kx-seg kx-value" data-n="2">Мы закрываем смены своим персоналом без найма в штат: вы платите за отработанные часы, текучка и оформление на нас.<sup>2</sup></span> <span class="kx-seg kx-ask" data-n="3">Посчитаю стоимость на вашем объёме, 15 минут?<sup>3</sup></span><i>12:04 ✓✓</i></div><div class="kx-b them">Аутсорс обычно дороже своих.<i>12:31</i></div><div class="kx-b me">По ставке — да, а по итогу часто нет: текучка, оформление и простои на нас. Посчитаю на ваших 12 позициях. Завтра или в пятницу?<i>12:33 ✓✓</i></div><div class="kx-b them">Давайте в пятницу утром.<i>12:40</i></div><div class="kx-b sys">Встреча назначена · передали менеджеру с выжимкой</div></div>
+    <figcaption>Пример по сценарию проекта. Имена изменены.</figcaption>
+  </figure>
+  <div class="kx-why"><h5>Почему первое сообщение сработало</h5><ol><li class="kx-hook"><b>1</b><div><strong>Повод</strong><span>Почему пишем именно сейчас: вакансия, запуск, прошлый запрос</span></div></li><li class="kx-value"><b>2</b><div><strong>Польза</strong><span>Его проблема в его словах, а не описание нашего продукта</span></div></li><li class="kx-ask"><b>3</b><div><strong>Маленький шаг</strong><span>Короткий созвон и выбор из двух дней вместо «давайте обсудим»</span></div></li></ol></div>
+</div></div>
+    <div class="kx-objs"><h5>Возражения и что отвечали</h5><div class="kx-objg"><div class="kx-obj"><b>«Дороже своих»</b><span>Считаем полную стоимость: текучка, оформление, простои.</span></div><div class="kx-obj"><b>«Были плохие подрядчики»</b><span>Предлагаем пилот на одну смену.</span></div></div></div>
+    
+    <div class="kx-cta"><p>Хотите так же в&nbsp;своей нише? Разберём вашу аудиторию и&nbsp;скажем, чего ждать.</p><a class="kx-btn" href="#lead" data-case="Работа в ритме">Хочу так же <span aria-hidden="true">→</span></a></div>
+  </div>
+</article></div>
+  <p class="kx-empty" hidden>Под такой фильтр кейса пока нет. Оставьте заявку — разберём вашу нишу на&nbsp;первом разговоре.</p>
+</div></section>
+
+<section class="kx-math"><div class="wrap">
+  <div class="kx-mh"><h2>Как выглядит воронка в&nbsp;среднем</h2><p>Цифры по&nbsp;нашим проектам выдачи. В&nbsp;каждой нише своя картина, на&nbsp;старте говорим, чего ждать именно у&nbsp;вас.</p></div>
+  <div class="kx-avg">
+    <div><b>1&nbsp;000</b><span>персональных сообщений ЛПР</span></div><i>→</i>
+    <div><b>20–40</b><span>встреч: 2–4% сообщений доходят до&nbsp;встречи</span></div><i>→</i>
+    <div><b>6–20</b><span>сделок: в&nbsp;кейсах выше 30–50% встреч заканчиваются продажей</span></div>
+  </div>
+  <div class="kx-calc" id="calc">
+    <div class="kx-calc-in">
+      <h3>Посчитайте окупаемость</h3>
+      <label>Средний чек сделки, ₽<input type="number" name="check" value="300000" min="0" step="10000"></label>
+      <label>Встреч в&nbsp;месяц<input type="number" name="meet" value="20" min="1" step="1"></label>
+      <label>Цена встречи, ₽<input type="number" name="price" value="10000" min="0" step="500"></label>
+      <label>Встреча → сделка, %<input type="number" name="conv" value="30" min="1" max="100" step="1"></label>
+      <p class="kx-fine">По&nbsp;кейсам: dmp.one 29,6%, JOBSKI 41%, IThub 50%. Возьмите свою конверсию, если знаете её.</p>
+    </div>
+    <div class="kx-calc-out">
+      <div><span>Бюджет в&nbsp;месяц</span><b data-o="budget">—</b></div>
+      <div><span>Сделок</span><b data-o="deals">—</b></div>
+      <div><span>Выручка с&nbsp;этих сделок</span><b data-o="rev">—</b></div>
+      <div class="kx-roi"><span>Каждый вложенный рубль возвращает</span><b data-o="roi">—</b></div>
+      <a class="kx-btn" href="#lead" data-case="Калькулятор окупаемости">Обсудить мои цифры <span aria-hidden="true">→</span></a>
+    </div>
+  </div>
+</div></section>
+
+<section class="kx-formats"><div class="wrap">
+  <h2>Три формата работы</h2>
+  <div class="kx-fmt">
+    <div><span class="kx-chip t1">Встречи под ключ</span><h3>Мы находим ЛПР, пишем и&nbsp;назначаем встречи</h3><p>Вы проводите встречи и&nbsp;платите за&nbsp;результат. Можно начать с&nbsp;триала на&nbsp;500 компаний, чтобы проверить сегмент.</p><b>5&nbsp;000–15&nbsp;000&nbsp;₽ за&nbsp;встречу</b><a href="#find" data-jump="turnkey">Кейсы под ключ →</a></div>
+    <div><span class="kx-chip t2">Своя команда</span><h3>Учим вашу команду аутричу за&nbsp;6 занятий</h3><p>На&nbsp;вашем продукте и&nbsp;вашей аудитории: отбор, контакты, цепочки, автоматизация, диалоги, метрики. До&nbsp;5 человек.</p><b>от&nbsp;2&nbsp;500&nbsp;₽ за&nbsp;встречу на&nbsp;своей инфраструктуре</b><a href="#find" data-jump="team">Кейсы обучения →</a></div>
+    <div><span class="kx-chip t3">Реактивация базы</span><h3>Возвращаем клиентов из&nbsp;вашей CRM, которые не&nbsp;купили</h3><p>ИИ-агент разбирает историю каждой сделки, мы пишем лично и&nbsp;доводим до&nbsp;встречи, записи или заказа.</p><b>от&nbsp;437&nbsp;₽ за&nbsp;целевое действие</b><a href="#find" data-jump="rx">Кейсы реактивации →</a></div>
+  </div>
+  <div class="kx-ndas"><h3>Ещё 4 проекта под NDA</h3><p class="kx-fine">Названия и&nbsp;цифры закрыты договором. На&nbsp;созвоне расскажем подробнее, насколько позволяет договор.</p><div class="kx-ndag"><div class="kx-nda"><span class="kx-chip n">NDA</span><small>IT, B2B-сервисы</small><b>Одна из крупнейших IT-компаний России</b><p>Приглашали компании на международную конференцию клиента: нашли ЛПР и вели переписку до подтверждения участия.</p></div><div class="kx-nda"><span class="kx-chip n">NDA</span><small>Ритейл, B2B</small><b>B2B-направление федерального ритейлера</b><p>Встречи с ЛПР под ключ: аудитория, персональные цепочки, диалоги до встречи.</p></div><div class="kx-nda"><span class="kx-chip n">NDA</span><small>Облачная инфраструктура</small><b>Облачный провайдер федерального уровня</b><p>Встречи с ЛПР для B2B-направления под ключ.</p></div><div class="kx-nda"><span class="kx-chip n">NDA</span><small>Гостиничный бизнес</small><b>Сервис для отелей крупнейшей финансовой экосистемы</b><p>Встречи с ЛПР для B2B-направления под ключ.</p></div></div></div>
+</div></section>
+
+<section class="ld kx-lead" id="lead"><div class="wrap"><div class="ld-b" id="contact">
+  <div>
+    <h2>Разберём вашу нишу и&nbsp;покажем похожие кейсы</h2>
+    <p class="sub">Оставьте контакты. На&nbsp;первом разговоре скажем, на&nbsp;кого писать, какие заходы сработали в&nbsp;похожих проектах и&nbsp;сколько встреч ждать.</p>
+    <p class="kx-picked" hidden>Вы смотрели кейс: <b></b></p>
+  </div>
+  <form class="lf" action="/lead.php" method="post" novalidate>
+    <label>Имя<input name="name" type="text" autocomplete="name" placeholder="Как к вам обращаться" required></label>
+    <label>Почта<input name="email" type="email" autocomplete="email" inputmode="email" placeholder="name@company.ru" required></label>
+    <label>Телефон<input name="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="+7 900 000-00-00" required></label>
+    <label>Telegram<input name="telegram" type="text" autocomplete="off" placeholder="@username"></label>
+    <input name="product" type="hidden" value="Кейсы">
+    <input class="hp" name="website" type="text" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <button class="hb" type="submit">Отправить заявку</button>
+    <p class="msg" role="status"></p>
+    <p class="fine">Нажимая кнопку, вы соглашаетесь на&nbsp;обработку персональных данных.</p>
+  </form>
+</div></div></section>
+
+</main>
+<script src="../assets/site.js?v=7"></script>
+<script src="../assets/home.js?v=6"></script>
+<script>(function(){
+  var root=document.querySelector('.kx-find'); if(!root) return;
+  var cards=[].slice.call(document.querySelectorAll('.kx-case'));
+  var st={task:'all',aud:'all',q:''};
+  var cnt=document.querySelector('.kx-count'), empty=document.querySelector('.kx-empty');
+  function word(n){var m=n%10,h=n%100;if(m==1&&h!=11)return 'кейс';if(m>=2&&m<=4&&(h<10||h>=20))return 'кейса';return 'кейсов';}
+  function apply(){
+    var n=0;
+    cards.forEach(function(c){
+      var ok=(st.task=='all'||c.dataset.task==st.task)&&(st.aud=='all'||(' '+c.dataset.aud+' ').indexOf(' '+st.aud+' ')>-1)&&(!st.q||c.dataset.q.indexOf(st.q)>-1);
+      c.hidden=!ok; if(ok)n++;
+    });
+    cnt.textContent='Показано '+n+' '+word(n)+(n?'. Нажмите на кейс, чтобы открыть полный разбор.':'');
+    empty.hidden=n>0;
+  }
+  [].forEach.call(document.querySelectorAll('.kx-f-btn'),function(b){
+    b.addEventListener('click',function(){
+      var key=b.dataset.task?'task':'aud';
+      [].forEach.call(b.parentNode.querySelectorAll('.kx-f-btn'),function(x){x.classList.remove('on')});
+      b.classList.add('on'); st[key]=b.dataset[key]; apply();
+    });
+  });
+  var s=document.querySelector('.kx-search input');
+  if(s) s.addEventListener('input',function(){st.q=s.value.trim().toLowerCase();apply();});
+  function toggle(c,open){
+    var o=open===undefined?!c.classList.contains('open'):open;
+    c.classList.toggle('open',o); c.querySelector('.kx-head').setAttribute('aria-expanded',o?'true':'false');
+  }
+  cards.forEach(function(c){c.querySelector('.kx-head').addEventListener('click',function(){toggle(c);
+    if(c.classList.contains('open')&&history.replaceState)history.replaceState(null,'','#'+c.id);});});
+  [].forEach.call(document.querySelectorAll('[data-jump]'),function(a){
+    a.addEventListener('click',function(){var b=document.querySelector('.kx-f-btn[data-task="'+a.dataset.jump+'"]'); if(b)b.click();});
+  });
+  function openHash(){
+    var h=location.hash.slice(1); if(!h) return;
+    var map={reactivation:'rx',rx:'rx',training:'team',turnkey:'turnkey'};
+    if(map[h]){var b=document.querySelector('.kx-f-btn[data-task="'+map[h]+'"]'); if(b)b.click(); return;}
+    var id=h.indexOf('rx-')==0?'case-'+h.slice(3):h;
+    var c=document.getElementById(id); if(c&&c.classList.contains('kx-case')){toggle(c,true);c.scrollIntoView();}
+  }
+  openHash(); window.addEventListener('hashchange',openHash);
+  apply();
+  // выбранный кейс уходит в заявку
+  var prod=document.querySelector('#lead input[name="product"]'), picked=document.querySelector('.kx-picked');
+  [].forEach.call(document.querySelectorAll('[data-case]'),function(a){
+    a.addEventListener('click',function(){
+      if(prod) prod.value='Кейсы: '+a.dataset.case;
+      if(picked){picked.hidden=false;picked.querySelector('b').textContent=a.dataset.case;}
+      setTimeout(function(){var f=document.querySelector('#lead input[name="name"]'); if(f)f.focus({preventScroll:true});},400);
+    });
+  });
+  // калькулятор
+  var calc=document.getElementById('calc');
+  if(calc){
+    var fmt=function(v){return Math.round(v).toLocaleString('ru-RU').replace(/,/g,' ')+' ₽';};
+    var run=function(){
+      var g=function(n){return parseFloat(calc.querySelector('[name="'+n+'"]').value)||0;};
+      var budget=g('meet')*g('price'), deals=g('meet')*g('conv')/100, rev=deals*g('check');
+      calc.querySelector('[data-o="budget"]').textContent=fmt(budget);
+      calc.querySelector('[data-o="deals"]').textContent=(Math.round(deals*10)/10).toLocaleString('ru-RU');
+      calc.querySelector('[data-o="rev"]').textContent=fmt(rev);
+      calc.querySelector('[data-o="roi"]').textContent=budget>0?(Math.round(rev/budget*10)/10).toLocaleString('ru-RU')+' ₽':'—';
+    };
+    [].forEach.call(calc.querySelectorAll('input'),function(i){i.addEventListener('input',run);});
+    run();
+  }
+})();
+</script>
+</body>
+</html>
